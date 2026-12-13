@@ -3,5 +3,5 @@
 
 
 
-[Foundation](//github.com/kwdd64-D/foundation)[
+[Foundation](//github.com/kwdd64-D/foundation)
 
