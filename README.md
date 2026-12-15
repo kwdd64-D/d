@@ -67,16 +67,16 @@
 <summary>Repository Navigation</summary>
 
 <!-- Web Links -->
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th colspan="4"><i>Web links open Repository files only</i></th>
     </tr>
     <tr>
-      <th align="left">GitHub</th>
-      <th align="left">Responsibility</th>
-      <th align="left">Authority and change rule</th>
-      <th align="left">Further Details</th>
+      <th align="left" width="10%">GitHub</th>
+      <th align="left" width="30%">Responsibility</th>
+      <th align="left" width="30%">Authority and change rule</th>
+      <th align="left" width="30%">Further Details</th>
     </tr>
   </thead>
   <tbody>
@@ -96,16 +96,16 @@
 </table>
 
 <!-- Local Links -->
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th colspan="4"><i>Local links open in Obsidian only</i></th>
     </tr>
     <tr>
-      <th align="left">Local</th>
-      <th align="left">Responsibility</th>
-      <th align="left">Authority and change rule</th>
-      <th align="left">Further Details</th>
+      <th align="left" width="10%">Local</th>
+      <th align="left" width="30%">Responsibility</th>
+      <th align="left" width="30%">Authority and change rule</th>
+      <th align="left" width="30%">Further Details</th>
     </tr>
   </thead>
   <tbody>
