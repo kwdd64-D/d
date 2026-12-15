@@ -50,68 +50,9 @@
 </details>
 
 
-------------------------
-
-
-<!--
-> [!note]- Repository Navigation
->
-> | Local                                     | GitHub                                                                         | Responsibility                                                  | Authority and change rule                          | Further Details                            |
-> | ----------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |-------------------------------------------------------------------------------------------------|
-> | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
--->
-
-
-<details>
-<summary>GitHub Repository Navigation</summary>
-
-| GitHub | Responsibility | Authority and change rule | Further Details |
-| :--- | :--- | :--- | :--- |
-| **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-
-</details>
-
-
----------------
-The Next two sections
-
-<details>
-<summary><b>Repository Navigation</b></summary>
-
-| GitHub | Responsibility | Authority and change rule | Further Details |
-| :--- | :--- | :--- | :--- |
-| [web](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, ... | Authoritative. ... | ... |
 
 
 
-
-> [!note]- Repository Navigation
->
-> | Local                                     | GitHub                                                                         | Responsibility                                                  | Authority and change rule                          | Further Details                            |
-> | ----------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |-------------------------------------------------------------------------------------------------|
-> | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-
-
-</details>
-
-
---------------
-
-
-
-> [!faq]- Click to expand
-> Hidden content here (collapsed by default)
-
-> [!tip]+ Click to collapse
-> Content here (expanded by default)
-
-
-> [!note]- Title
-> Hidden content
-
-
-
-----------------------------------
 
 
 
