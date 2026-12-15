@@ -18,6 +18,7 @@
 
 
 
+<!-- LOCAL_START -->
 > [!note]- Local Repository Navigation
 >
 > | Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
@@ -30,6 +31,7 @@
 > | [Local Observable](../observable/README.md) | TODO | TODO | TODO |
 > | [Local Shared](../shared/README.md) | TODO | TODO | TODO |
 > | [Local Utilities](../utilities/README.md) | TODO | TODO | TODO |
+<!-- LOCAL_END -->
 
 
 <details>
