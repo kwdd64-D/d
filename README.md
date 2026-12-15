@@ -1,15 +1,43 @@
-# d
+# Local GitHub Clone - "D:\d\README.md"
 
-[Foundation](//github.com/kwdd64-D/foundation)
+- **Date:** 12/14/26
+- **Version:** 0.1.0
+- **Author:** ( )
 
--
+* # Purpose and Goals
 
-[Foundation](https://github.com/kwdd64-D/foundation/blob/main/README.md)
+- D is a single abstraction layer between the machine and human intent,
+  while giving AI a deterministic view of that intent.
+  
+- # Navigation  
+  
+- Start with the area most relevant to your task.
+- Each area's README introduces its responsibilities and links to its contents.
+- Follow links down for detail.
+- Use the root README as the return point when moving between major areas.  
 
--
+> [!note]- Local Repository Navigation
+>
+> | Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
+> | -------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------- |-------------------------------------------------------------------------------|
+> | [Local Foundation](../foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+> | [Local Docs](../docs/README.md) | D on particular substrates, plus D tools | What exists. Verify behavior before relying on it | Implementations → Observable - Builds and integrates working representations |
+> | [Local Rebuild Plan](../docs/rebuild_plan.md) | TODO | TODO | TODO |
+> | [Local Experiments](../experiments/README.md) | TODO | TODO | TODO |
+> | [Local Iterations](../iterations/README.md) | TODO | TODO | TODO |
+> | [Local Observable](../observable/README.md) | TODO | TODO | TODO |
+> | [Local Shared](../shared/README.md) | TODO | TODO | TODO |
+> | [Local Utilities](../utilities/README.md) | TODO | TODO | TODO |
 
-[Foundation](/blob/master/README.md)
+> [!note]+ GitHub Repository Navigation
+>
+> | Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
+> | -------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------- |-------------------------------------------------------------------------------|
+> | **[Foundation](https://github.com/kwdd64-D/foundation/blob/main/README.md)**           | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+> | **[Implementations](./implementations/README.md)** | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
+> | **[Observable](./observable/README.md)**           | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
+> | **[Lab](./lab/README.md)**                         | Pre-D exploration across languages                                      | Not authoritative. Nothing depends on it           | Lab -> Implementations - Origin of exploratory work and new development       |
+> | **[D Shared](./d_shared/README.md)**               | Shared code, audit and data used by both implementations and observable | One definition each. Coordinate changes            | Supplies reusable resources to implementations and observable                 |
+> | **[D Utils](./d_utils/README.md)**                 | Supporting utilities                                                    | Helper only                                        | External Dependencies D relies upon right now                                 |
+> | **[D Docs](./d_docs/README.md)**                   | Documentation about the repo and its apps                               | Reference only                                     | General Documentation                                                         |
 
--
-
-[Local Foundation](../foundation/README.md)
