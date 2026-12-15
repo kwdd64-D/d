@@ -109,3 +109,40 @@ The Next two sections
 > [!note]- Title
 > Hidden content
 
+
+
+----------------------------------
+
+
+
+
+
+
+
+
+
+
+<details>
+<summary>Repository Navigation</summary>
+ 
+<table>
+  <thead>
+    <tr>
+      <th align="left">GitHub</th>
+      <th align="left">Responsibility</th>
+      <th align="left">Authority and change rule</th>
+      <th align="left">Further Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">web</a></td>
+      <td>Intent, ...</td>
+      <td>Authoritative. ...</td>
+      <td>...</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
