@@ -18,9 +18,9 @@
 
 | Area                                                                     | Responsibility                                                          | Authority and change rule                          | Futher Details                                                                |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [Foundation](https://github.com/kwdd64-D/d/tree/main/foundation/d_intent/README.md) | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge                                    |
-| **[Implementations](./implementations/README.md)**                       | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
-| **[Observable](./observable/README.md)**                                 | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
+| [Intent](https://github.com/kwdd64-D/d/tree/main/foundation/d_intent/README.md) | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge                                    |
+| **[Architecture](https://github.com/kwdd64-D/d/tree/main/foundation/d_architecture/README.md)**                       | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
+| **[Bedrock](https://github.com/kwdd64-D/d/tree/main/foundation/d_bedrock/README.md)**                                 | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
 
 
 
