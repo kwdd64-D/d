@@ -124,14 +124,13 @@ The Next two sections
 
 <details>
 <summary>Repository Navigation</summary>
- <!-- Web Links --> 
- <table>
+
+<!-- Web Links -->
+<table>
   <thead>
     <tr>
       <th colspan="4"><i>Web links open Repository files only</i></th>
     </tr>
-  </thead>
-  <thead>
     <tr>
       <th align="left">GitHub</th>
       <th align="left">Responsibility</th>
@@ -148,14 +147,13 @@ The Next two sections
     </tr>
   </tbody>
 </table>
+
 <!-- Local Links -->
 <table>
   <thead>
     <tr>
       <th colspan="4"><i>Local links open in Obsidian only</i></th>
     </tr>
-  </thead>
-  <thead>
     <tr>
       <th align="left">Local</th>
       <th align="left">Responsibility</th>
@@ -172,6 +170,7 @@ The Next two sections
     </tr>
   </tbody>
 </table>
+
 </details>
 
 
