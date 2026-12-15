@@ -95,7 +95,15 @@ The Next two sections
 </details>
 
 
+--------------
 
+
+
+> [!faq]- Click to expand
+> Hidden content here (collapsed by default)
+
+> [!tip]+ Click to collapse
+> Content here (expanded by default)
 
 
 
