@@ -1,0 +1,3 @@
+# "D:\d\foundation\d_architecture\conceptual_model\software_computation.md"
+
+4. **Software Computation (`Transition -> Transaction`):** Meaningful state changes operating on identified, organized structures (**Transitions**, e.g., capability ownership transfer, framebuffer materialization, ring insertion/removal, descriptor sealing) grouped into coherent atomic units (**Transactions**, e.g., capability negotiation, producer-cart registration, `DOC1` materialization, xHCI ownership transfer). *(CLARITY NEEDED: Exact boundary between `Transition` and `Transaction`.)*

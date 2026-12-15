@@ -1,0 +1,3 @@
+# "D:\d\foundation\d_architecture\conceptual_model\software_foundation.md"
+
+3. **Software Foundation (`Identity -> Organization -> Relationships`):** Software introduces **Identity** (distinguishing things so ownership and relationships can exist), **Organization** (arranging identities into records, tables, descriptors, capabilities, capsules, rings), and **Relationships** (ownership, dependency, containment, reference, capability exposure). Intended to remain invariant as domains and apps grow.

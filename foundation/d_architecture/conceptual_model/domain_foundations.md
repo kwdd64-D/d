@@ -1,0 +1,3 @@
+# "D:\d\foundation\d_architecture\conceptual_model\domain_foundations.md"
+
+5. **Domain Foundations:** Higher-level human constructs (`Grid`, `Coordinates`, `Geometry`, `Color`, `Sound`, `Text`, `Runes`, `AREA`, `Capability Records`) built atop organized computation. Replaceable and must not leak into the Software Foundation. *(CLARITY NEEDED: Whether `Grid` is a domain strategy or deeper organizational primitive.)*

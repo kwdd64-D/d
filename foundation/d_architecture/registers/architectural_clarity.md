@@ -1,0 +1,24 @@
+# "D:\d\foundation\d_architecture\registers\architectural_clarity.md"
+
+## Part IV — Architectural Clarity Register & Working Principles
+
+### 12. Architectural Clarity Register
+
+| Area | Question Requiring Clarity |
+|---|---|
+| Section ownership | Which section and alignment rules are universal, and which are target-specific? |
+| Core | Does `Core` mean shared implementation, foundational software rules, or both? |
+| Substrate boundary | What is host-independent versus genuinely hardware-independent? |
+| Host ABI | Is the four-procedure contract universal or specifically graphical? |
+| Keys | What is the formal distinction between input identities (`KEY_*`) and host actions (`HOST_KEY_*`)? |
+| Generated tables | Where is the authoritative format definition independent of generator language? |
+| Binary assets | Which validations are required beyond exact byte dimensions? |
+| Fact Registry | What categories of facts and derived representations must it track? |
+| Global naming | What exactly qualifies as global state requiring a `g_` prefix? |
+| Producer lifecycle | What guarantees residency and who owns the loaded image? |
+| Capability protocol | What are the exact byte layouts, lifetimes, and relationships between `DPU1`, `DCT1`, `DCP2`, and `DOC1`? |
+| Capsules | What is the full execution, memory, alignment, and ownership contract for `DOC1`? |
+| Boot phases | What resources and services are valid on each side of `ExitBootServices`, and how are partial failures handled? |
+| `Transition` vs `Transaction` | Is a transaction strictly a bounded set of transitions, and how does ownership transfer decompose? |
+| `AREA` & `Grid` | Are they shared spatial-domain strategies rather than foundational primitives? |
+| Repository | Which boundaries are conceptual and which are only organizational? |
