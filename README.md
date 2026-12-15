@@ -144,7 +144,24 @@ The Next two sections
   </tbody>
 </table>
 
-
+<table>
+  <thead>
+    <tr>
+      <th align="left">Local</th>
+      <th align="left">Responsibility</th>
+      <th align="left">Authority and change rule</th>
+      <th align="left">Further Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a class="internal-link" data-href="../foundation/README.md" href="../foundation/README.md">Foundation</a></td>
+      <td>Intent, ...</td>
+      <td>Authoritative. ...</td>
+      <td>...</td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
