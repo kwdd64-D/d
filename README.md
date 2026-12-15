@@ -142,6 +142,11 @@ The Next two sections
       <td>...</td>
     </tr>
   </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="4"><i>Web Repository will only open Repository files only</i></td>
+    </tr>
+  </tfoot>  
 </table>
 
 <table>
@@ -161,6 +166,11 @@ The Next two sections
       <td>...</td>
     </tr>
   </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="4"><i>Local links open in Obsidian only</i></td>
+    </tr>
+  </tfoot>
 </table>
 
 </details>
