@@ -1,23 +1,11 @@
-# Local GitHub Clone - "D:\d\README.md"
+# "D:\d\foundation\README.md"
 
-- **Date:** 12/14/26
-- **Version:** 0.1.0
-- **Author:** ( )
+- This is where D begins, the fundamental truth of the machine, with as few human assumptions as possible
 
-# Purpose and Goals
-
-- To create a single abstraction layer between the machine and human intent,
-  while giving AI a deterministic view of that intent.
-  
-# Navigation  
-  
-- Start with the area most relevant to your task.
-- Each area's README introduces its responsibilities and links to its contents.
-- Follow links down for detail.
-- Use the root README as the return point when moving between major areas.  
+- These folders and files are intended to outline the intent, that lead to the architecture, that lead to the bedrock
 
 <details open>
-<summary >Web Repository Navigation</summary>
+<summary>Web Repository Navigation</summary>
 
 <!-- Web Links -->
 <table width="100%">
@@ -34,17 +22,30 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">Foundation</a></td>
-      <td>Intent, ...</td>
-      <td>Authoritative. ...</td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_intent/README.md">Intent</a></td>
+      <td>Every thing must start with intent </td>
+      <td>A...</td>
       <td>...</td>
     </tr>
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/docs/README.md">Docs</a></td>
-		<td>Intent, ...</td>
-		<td>Authoritative. ...</td>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/README.md">Architecture</a></td>
+		<td>The overall Architecture </td>
+		<td>...</td>
 		<td>...</td>
 	</tr>	
+	<tr>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_bedrock/README.md">Bedrock</a></td>
+		<td>The bedrock of the modern machine </td>
+		<td>...</td>
+		<td>...</td>
+	</tr>
+<!-- Keep this and other shortcuts at the bottom -->	
+	<tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/README.md">Home</a></td> <!-- This works correctly -->
+      <td>Return to main Readme</td>
+      <td></td>
+      <td></td>
+    </tr>		
   </tbody>
 </table>
 
@@ -68,54 +69,34 @@
   </thead>
   <tbody>
     <tr>
-      <td><a class="internal-link" data-href="../foundation/README.md" href="../foundation/README.md">Foundation</a></td>
-      <td>Intent, architecture, governance, registers and standards for D</td>
-      <td>Authoritative. Changes are deliberate and recorded</td>
-      <td>Authority doesn't mean immune to challenge</td>
+      <td><a class="internal-link" data-href="../d_intent/README.md" href="../d_intent/README.md">Intent</a></td>
+      <td>Every thing must start with intent </td>
+      <td>...</td>
+      <td>...</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../docs/README.md" href="../docs/README.md">Docs</a></td>
-      <td>Documentation about the repo and its apps  </td>
-      <td>Reference only</td>
-      <td>General Documentation</td>
+      <td><a class="internal-link" data-href="../d_architecture/README.md" href="../d_architecture/README.md">Architecture</a></td>
+      <td>The overall Architecture </td>
+      <td>...</td>
+      <td>...</td>
     </tr>	
     <tr>
-      <td><a class="internal-link" data-href="../docs/rebuild_plan.md" href="../docs/rebuild_plan.md">Rebuild Plan</a></td>
-      <td>Basic Rebuild Outline</td>
+      <td><a class="internal-link" data-href="../d_bedrock/README.md" href="../d_bedrock/README.md">Bedrock</a></td>
+      <td>The bedrock of the modern machine </td>
+      <td>...</td>
+      <td>...</td>
+    </tr>	
+<!-- Keep this and other shortcuts at the bottom -->	
+	<tr>
+      <td><a class="internal-link" data-href="/README.md" href="/README.md">Home</a></td> <!-- This works correctly -->
+      <td>Return to main Readme</td>
       <td></td>
       <td></td>
-    </tr>		
-    <tr>
-      <td><a class="internal-link" data-href="../experiments/readme.md" href="../experiments/readme.md">Experiements</a></td>
-      <td>Pre-D exploration across languages  </td>
-      <td>Not authoritative. Nothing depends on it </td>
-      <td>Lab -> Iterations - Origin of exploratory work and new development </td>
-    </tr>
-    <tr>
-      <td><a class="internal-link" data-href="../iterations/readme.md" href="../iterations/readme.md">Iterations</a></td>
-      <td>D on particular substrates, plus D tools </td>
-      <td>What exists. Verify behavior before relying on it </td>
-      <td>Iterations -> Observable - Builds and integrates working representations</td>
-    </tr>
-    <tr>
-      <td><a class="internal-link" data-href="../observable/readme.md" href="../observable/readme.md">Observable</a></td>
-      <td>Evidence gathered from available hardware  </td>
-      <td>Read-only. Scoped to the machine and tool version </td>
-      <td>Records demonstrated results, where warranted   </td>
-    </tr>
-    <tr>
-      <td><a class="internal-link" data-href="../shared/readme.md" href="../shared/readme.md">Shared</a></td>
-      <td>Shared code, audit and data used by both implementations and observable</td>
-      <td>One definition each. Coordinate changes </td>
-      <td>Supplies reusable resources to implementations and observable</td>
-    </tr>
-    <tr>
-      <td><a class="internal-link" data-href="../utilities/readme.md" href="../utilities/readme.md">Utilities</a></td>
-      <td>Supporting utilities</td>
-      <td>Helper only  </td>
-      <td>External Dependencies D relies upon right now </td>
     </tr>	
   </tbody>
 </table>
 
 </details>
+
+
+
