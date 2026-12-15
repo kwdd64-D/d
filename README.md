@@ -73,7 +73,7 @@
 
 
 ---------------
-
+The Next two sections
 
 > [!note]- Repository Navigation
 > | Local | GitHub | Responsibility | Authority and change rule | Further Details |
