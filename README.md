@@ -49,3 +49,20 @@
 | **[D Docs](./d_docs/README.md)**                   | Documentation about the repo and its apps                               | Reference only                                     | General Documentation                                                         |
 </details>
 
+
+
+
+
+
+
+
+
+<details>
+<summary>Repository Navigation</summary>
+
+| Area | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- |
+| **[Foundation](../foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+
+</details>
+
