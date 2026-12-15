@@ -18,7 +18,7 @@
 
 | Area                                                                     | Responsibility                                                          | Authority and change rule                          | Futher Details                                                                |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [Foundation](https://github.com/kwdd64-D/foundation/blob/main/README.md) | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge                                    |
+| [Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge                                    |
 | **[Implementations](./implementations/README.md)**                       | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
 | **[Observable](./observable/README.md)**                                 | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
 
