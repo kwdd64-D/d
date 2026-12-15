@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>d_uefi_snap Sanitizer</title>
+<style>
+:root{--bg:#121316;--pn:#1b1d22;--ln:#383c45;--fg:#d8dae0;--ac:#6bb0ff;--ok:#5ad37b;--wa:#e6b450;--er:#f06060}
+*{box-sizing:border-box}body{margin:0;padding:14px;background:var(--bg);color:var(--fg);font:13px ui-monospace,Consolas,monospace}
+h1{font-size:17px;margin:0 0 4px}h2{font-size:13px;margin:0 0 8px;color:var(--ac)}.pn{background:var(--pn);border:1px solid var(--ln);border-radius:6px;padding:10px;margin-bottom:10px}
+button,input[type=text]{font:inherit;color:var(--fg);background:#262a31;border:1px solid var(--ln);border-radius:4px;padding:4px 9px}button{cursor:pointer}button.on{background:var(--ac);color:#000}
+label{display:block;margin:3px 0}.m{opacity:.65}.ok{color:var(--ok)}.wa{color:var(--wa)}.er{color:var(--er)}
+#cols{display:flex;gap:10px;align-items:flex-start}#fl{width:330px;max-height:70vh;overflow:auto;flex:none}
+.f{padding:3px 4px;border-bottom:1px solid var(--ln);cursor:pointer;word-break:break-all}.f.s{background:#2a3446}
+#df{flex:1;min-width:0;overflow:auto;max-height:70vh}table{border-collapse:collapse;width:100%}td,th{padding:1px 6px;vertical-align:top;white-space:pre-wrap;word-break:break-all;text-align:left}
+td.o,td.n{width:50%;border-left:1px solid var(--ln)}tr.c td.o{background:#3a1d1f}tr.c td.n{background:#1d3a26}
+</style></head><body>
+<h1>d_uefi_snap Sanitizer</h1>
+<div class="m">Runs entirely in this page: no network, no uploads (CSP blocks every request). Redaction is best-effort. You decide what is safe to publish, so review the diff.</div>
+<div id="app"></div>
+<script>
+"use strict";
+/* ===== CORE: bounds, alignment, atomicity only ===== */
+const BUF=new ArrayBuffer(8192),DV=new DataView(BUF),SZ=BUF.byteLength;
+const CORE={
+ read(a){return(a<0||a&3||a+4>SZ)?0:DV.getUint32(a,true)},
+ commit(w){for(const x of w)if(x.addr<0||x.addr&3||x.addr+4>SZ)return{ok:false,err:'bad addr '+x.addr};
+  const u=w.map(x=>[x.addr,DV.getUint32(x.addr,true)]);
+  try{for(const x of w)DV.setUint32(x.addr,x.val>>>0,true)}catch(e){u.forEach(([a,v])=>DV.setUint32(a,v,true));return{ok:false,err:String(e)}}
+  return{ok:true}},
+ seed(w){for(const x of w)DV.setUint32(x.addr,x.val>>>0,true)}};
+
+/* ===== Symbolic declarations ===== */
+const OPTS=[['serial','Serial numbers and asset tags (real values only; "Default string", "Unknown", zeros are kept)',1],['guid','Disk and partition GUIDs, e.g. HD(...,GPT,<guid>)',1],['disk','Disk identifiers: NVMe IDs and MBR signatures',1],['mac','MAC addresses (with or without separators)',1],['hex','Remove raw hex dumps (they repeat serials and UUIDs as bytes and ASCII)',1],['user','Windows user names in paths',1],['time','Date-time stamps',1],['email','Email addresses',1],['ip','IPv4 addresses in network device paths',1],['aml','Remove raw hex from DSDT.txt, SSDT.txt and acpi_tables.txt (about 1.7 MB of firmware bytecode that can embed engineer emails; decoded ACPI fields are kept)',1],['guidall','ALL other GUIDs, e.g. firmware module IDs (same on every unit of a BIOS build and useful for diagnosis; usually safe to leave off)',0]];
+const NF=128,NC=32; // max files, custom-string words
+const CONSTRAINTS={C_BOOL:[0,1],C_ACT:[0,2],C_TAB:[0,2],C_IDX:[0,NF],C_U32:[0,0xFFFFFFFF]};
+const RECORDS={ui:{tab:['C_TAB',0],sel:['C_IDX',0],chg:['C_BOOL',1],n:['C_IDX',0]},
+ opt:Object.fromEntries(OPTS.map(o=>[o[0],['C_BOOL',o[2]]])),
+ act:Object.fromEntries([...Array(NF)].map((_,i)=>['a'+i,['C_ACT',1]])),
+ cust:Object.fromEntries([...Array(NC)].map((_,i)=>['c'+i,['C_U32',0]]))};
+const ACTS=['Keep','Scrub','Drop'],TABS=['Review','Report','Diagnostics'];
+
+/* ===== Allocator: deterministic 4-byte layout, schema directory, envelope, cartridge table ===== */
+function allocate(R,C){let a=0;const L={},ca={},I=[],dir=[];
+ for(const n of Object.keys(C).sort()){ca[n]=a;I.push({addr:a,val:1},{addr:a+4,val:C[n][0]},{addr:a+8,val:C[n][1]});a+=12}
+ for(const r of Object.keys(R).sort()){L[r]={};for(const f of Object.keys(R[r]).sort()){L[r][f]=a;I.push({addr:a,val:R[r][f][1]});dir.push([a,ca[R[r][f][0]]]);a+=4}}
+ L.env=a;a+=32;L.tbl=a;a+=32;L.dir=a;I.push({addr:a,val:dir.length});dir.forEach(([t,c],i)=>{I.push({addr:a+4+i*8,val:t},{addr:a+8+i*8,val:c})});a+=4+dir.length*8;
+ return{L,I,ca,end:a}}
+const BOOT=allocate(RECORDS,CONSTRAINTS),L=BOOT.L;CORE.seed(BOOT.I);
+
+/* ===== Cartridge: constraint lookup and validation, the only write path ===== */
+const CARTRIDGE={
+ _resolve(addr){const n=CORE.read(L.dir);for(let i=0;i<n;i++)if(CORE.read(L.dir+4+i*8)===addr){const c=CORE.read(L.dir+8+i*8);return{min:CORE.read(c+4),max:CORE.read(c+8)}}return null},
+ validate(w){for(const x of w){const c=this._resolve(x.addr);if(!c)return{ok:false,err:'no constraint at '+x.addr};const v=x.val>>>0;if(v<c.min||v>c.max)return{ok:false,err:'out of range at '+x.addr}}return{ok:true}},
+ transact(w){const v=this.validate(w);return v.ok?CORE.commit(w):v}};
+const rd=a=>CORE.read(a),tx=w=>{const r=CARTRIDGE.transact(w);if(r.ok)render();else console.warn(r.err);return r};
+
+/* ===== Input data: read-only source files, kept outside the buffer ===== */
+let SRC=[];
+const dec=b=>{const u=new Uint8Array(b);return(u[0]===0xFF&&u[1]===0xFE)?new TextDecoder('utf-16le').decode(u).replace(/^\uFEFF/,''):new TextDecoder('utf-8').decode(u)};
+const defAct=p=>/MSDM/i.test(p)?2:1;
+function getCust(){let s='';for(let i=0;i<NC;i++){const v=rd(L.cust['c'+i]);for(let k=0;k<4;k++){const c=(v>>>(k*8))&255;if(c)s+=String.fromCharCode(c)}}return s}
+function putCust(s){return[...Array(NC)].map((_,i)=>{let v=0;for(let k=0;k<4;k++)v|=((s.charCodeAt(i*4+k)||0)&255)<<(k*8);return{addr:L.cust['c'+i],val:v}})}
+
+/* ===== Sanitizer: pure function of source text, options (from memory), custom strings ===== */
+const SAFE=/^(BootCurrent|BootOrder|BootNext|SecureBoot|SetupMode|AuditMode|DeployedMode|Timeout|PlatformLang|PlatformLangCodes|BootOptionSupport|OsIndicationsSupported|HwErrRecSupport|VendorKeys|SignatureSupport)$/;
+const PLACE=/^(default string|unknown|<null string>|none|n\/a|not specified|not available|not applicable|invalid|no asset tag|no asset information|asset ?tag|(system|chassis|base ?board) serial number|(to be )?fill(ed)? by o\.?e\.?m\.?|to be filled.*|0+|x+|x\.x|0123456789|9876543210|123456789)?$/i;
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function run(){const o={};for(const[k]of OPTS)o[k]=rd(L.opt[k]);
+ const cust=getCust().split(',').map(s=>s.trim()).filter(Boolean).map(s=>new RegExp(s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'));
+ const tk={},cnt={},tot={};const tok=(k,v)=>{const key=k+'\0'+v.toLowerCase();tot[k]=(tot[k]||0)+1;return tk[key]??=k+'-'+(cnt[k]=(cnt[k]||0)+1)};
+ const files=SRC.map((f,i)=>{const act=rd(L.act['a'+i]),ls=f.text.split(/\r?\n/),rows=[],c={};
+  const bump=k=>c[k]=(c[k]||0)+1;let inVar=false,safe=false,noted=false,prev='';
+  for(const l of ls){
+   if(act===0){rows.push([l,l]);continue}if(act===2){rows.push([l,null]);continue}
+   const vh=/^Variable \S+ '([^':]*:)?([^']*)'/.exec(l);if(vh){inVar=true;safe=SAFE.test(vh[2]);noted=false}
+   else if(/^Type[=:]/.test(l)&&!/^\s/.test(l))inVar=false;
+   if(o.aml&&/(^|[\/\\])(DSDT|SSDT|acpi_tables)\.txt$/i.test(f.path)&&/^[0-9A-F]{8} : [0-9A-F]{2} /.test(l)){rows.push([l,noted?null:(noted=true,'[AML bytecode dump removed]')]);bump('aml lines');continue}
+   if(/^\s*[0-9A-F]{8}: [0-9A-F]{2}[ -]/.test(l)){
+    if(o.hex&&!(inVar&&safe)){rows.push([l,noted||!inVar?null:(noted=true,'  [raw bytes removed]')]);bump('hex lines');continue}
+    rows.push([l,l]);continue}
+   let n=l;
+   if(o.serial)n=n.replace(/^(.*?\b(?:Serial ?Number|Asset ?Tag)\s*[:=]\s*)(.*?)\s*$/i,(m,p,v)=>PLACE.test(v.trim())?m:(bump('serial'),p+tok('SERIAL',v.trim())));
+   if(o.disk)n=n.replace(/NVMe\((0x[0-9A-F]+),([0-9A-F]{2}(?:-[0-9A-F]{2}){7})\)/gi,(m,a,id)=>(bump('disk id'),`NVMe(${a},${tok('NVME',id)})`)).replace(/MBR,(0x(?!0{8},)[0-9A-F]{8}),/gi,(m,s)=>(bump('disk id'),'MBR,'+tok('MBRSIG',s)+','));
+   if(o.email)n=n.replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g,m=>(bump('email'),tok('EMAIL',m)));
+   if(o.mac)n=n.replace(/MAC\(([0-9A-F]{12})\b/gi,(m,x)=>(bump('mac'),'MAC('+tok('MAC',x))).replace(/(?<![0-9A-F][:-])\b[0-9A-F]{2}(?:[:-][0-9A-F]{2}){5}\b(?![:-][0-9A-F])/gi,m=>(bump('mac'),tok('MAC',m)));
+   if(o.guid)n=n.replace(/^(\s*(?:System )?UUID\b[^:\n]*:\s*)([0-9A-F]{8}-(?:[0-9A-F]{4}-){3}[0-9A-F]{12})/i,(m,p,g)=>(bump('guid'),p+tok('GUID',g)));
+   if(o.ip)n=n.replace(/IPv4\((?!0\.0\.0\.0)(\d{1,3}(?:\.\d{1,3}){3})/g,(m,x)=>(bump('ip'),'IPv4('+tok('IP',x)));
+   if(o.guid)n=n.replace(/(GPT,)([0-9A-F]{8}-(?:[0-9A-F]{4}-){3}[0-9A-F]{12})/gi,(m,p,g)=>(bump('guid'),p+tok('GUID',g)));
+   if(o.guidall)n=n.replace(/\b[0-9A-F]{8}-(?:[0-9A-F]{4}-){3}[0-9A-F]{12}\b/gi,m=>(bump('guid'),tok('GUID',m)));
+   if(o.serial)n=n.replace(/(Volume serial number is\s+)(\S+(?:\s+\S+)?)/i,(m,p,v)=>(bump('serial'),p+tok('VOLSER',v)));
+   if(o.user)n=n.replace(/\b[A-Za-z]:\\[^\r\n|]*/g,()=>(bump('user'),'[LOCAL-PATH]'));
+   if(o.time)n=n.replace(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+\d\d\/\d\d\/\d{4}\s+\d\d:\d\d:\d\d(?:\.\d+)?/g,()=>(bump('time'),'[TIME]'));
+   if(o.user)n=n.replace(/(Users[\\\/])[^\\\/\s]+/gi,(m,p)=>(bump('user'),p+'USER'));
+   if(o.time&&prev&&/Snapshot taken at/i.test(prev)&&/^\d\d\/\d\d\/\d{4}\s*$/.test(n)){n='[DATE]';bump('time')}
+   if(o.time)n=n.replace(/^(\s*)\d\d\/\d\d\/\d{4}\s+\d\d:\d\d(?=\s)/,(m,s)=>(bump('time'),s+'xx/xx/xxxx  xx:xx'));
+   if(o.time&&/^\d\d:\d\d:\d\d(\.\d+)?\s*(\(\w+\))?\s*$/.test(n)){n='[TIME]';bump('time')}
+   if(o.time)n=n.replace(/\b\d{4}-\d\d-\d\d[ T]\d\d:\d\d(:\d\d)?\S*/g,()=>(bump('time'),'[TIME]'));
+   cust.forEach((r,j)=>{n=n.replace(r,()=>(bump('custom'),'CUSTOM-'+(j+1)))});
+   rows.push([l,n]);prev=l}
+  return{path:f.path,size:f.size,act,rows,counts:c,out:rows.filter(r=>r[1]!==null).map(r=>r[1]).join('\n')}});
+ return{files,tot}}
+
+/* ===== Diagnostics: read-only self-check ===== */
+function diag(){const R=[],n=rd(L.dir),seen=new Set(),end=BOOT.end;
+ R.push(['ok','buffer '+SZ+' bytes, layout ends at '+end]);if(end>SZ)R.push(['er','layout overflows buffer']);
+ for(let i=0;i<n;i++){const t=rd(L.dir+4+i*8),c=rd(L.dir+8+i*8);
+  if(seen.has(t))R.push(['er','duplicate target '+t]);seen.add(t);
+  if(t&3||c&3)R.push(['er','misaligned entry '+i]);if(t>=SZ||c>=SZ||rd(c)!==1)R.push(['er','dangling constraint pointer at entry '+i])}
+ R.push([R.some(r=>r[0]=='er')?'er':'ok','schema directory: '+n+' entries checked']);
+ const re=allocate(RECORDS,CONSTRAINTS);R.push([JSON.stringify(re.L)===JSON.stringify(L)?'ok':'er','allocator recomputation '+(JSON.stringify(re.L)===JSON.stringify(L)?'matches':'DIFFERS from')+' boot layout']);
+ R.push(['ok','envelope @'+L.env+' (32 B), cartridge table @'+L.tbl+' (32 B) reserved, in bounds']);return R}
+
+/* ===== Export helpers ===== */
+const T=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+const crc32=d=>{let c=~0;for(const b of d)c=T[(c^b)&255]^(c>>>8);return(~c)>>>0};
+function zip(fs){const E=new TextEncoder(),P=[],C=[];let off=0;
+ for(const f of fs){const nm=E.encode(f.name),d=E.encode(f.text),cr=crc32(d);
+  const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,1);h.setUint16(4,20,1);h.setUint16(6,0x800,1);h.setUint16(12,0x21,1);h.setUint32(14,cr,1);h.setUint32(18,d.length,1);h.setUint32(22,d.length,1);h.setUint16(26,nm.length,1);P.push(new Uint8Array(h.buffer),nm,d);
+  const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,1);c.setUint16(4,20,1);c.setUint16(6,20,1);c.setUint16(8,0x800,1);c.setUint16(14,0x21,1);c.setUint32(16,cr,1);c.setUint32(20,d.length,1);c.setUint32(24,d.length,1);c.setUint16(28,nm.length,1);c.setUint32(42,off,1);C.push(new Uint8Array(c.buffer),nm);off+=30+nm.length+d.length}
+ const cs=C.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,1);e.setUint16(8,fs.length,1);e.setUint16(10,fs.length,1);e.setUint32(12,cs,1);e.setUint32(16,off,1);
+ return new Blob([...P,...C,e.buffer],{type:'application/zip'})}
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+
+/* ===== Projection: full rebuild from memory on every render ===== */
+function render(){
+ const tab=rd(L.ui.tab),sel=rd(L.ui.sel),n=rd(L.ui.n),res=run();let h='';
+ h+=`<div class="pn"><h2>1. Load your SNAP folder</h2><label>Pick a SNAP_N folder: <input type="file" id="dir" webkitdirectory multiple></label><label>or pick files: <input type="file" id="fls" multiple></label>
+ <div class="m">${n?n+' text files loaded (UTF-16 and UTF-8 both handled). Output is written as UTF-8 with LF line ends.':'Nothing loaded yet. Non-text files are skipped.'}</div></div>`;
+ h+=`<div class="pn"><h2>2. What to remove</h2>${OPTS.map(([k,t])=>`<label><input type="checkbox" data-t="opt.${k}" ${rd(L.opt[k])?'checked':''}> ${esc(t)}</label>`).join('')}
+ <label>Your own strings to hide (comma separated, e.g. name, hostname, volume label): <input type="text" id="cust" size="50" value="${esc(getCust())}"></label>
+ <div class="m">Per file you choose Keep / Scrub / Drop. UEFI variable bodies are removed unless the variable is on a short harmless list (BootOrder, SecureBoot, SetupMode ...). MSDM defaults to Drop because it holds an OEM Windows key.</div></div>`;
+ h+=`<div class="pn">${TABS.map((t,i)=>`<button data-w="ui.tab" data-v="${i}" class="${i==tab?'on':''}">${t}</button>`).join(' ')} &nbsp; <button id="zip">Download sanitized zip</button> <button id="one">Download selected file</button></div>`;
+ if(tab==0){const f=res.files[sel];
+  h+=`<div id="cols"><div class="pn" id="fl">${res.files.map((f,i)=>`<div class="f ${i==sel?'s':''}" data-w="ui.sel" data-v="${i}">${esc(f.path)}<br>${ACTS.map((a,j)=>`<button data-w="act.a${i}" data-v="${j}" class="${j==f.act?'on':''}">${a}</button>`).join(' ')}</div>`).join('')||'<span class="m">No files</span>'}</div>`;
+  if(f){const rows=f.rows.filter(r=>!rd(L.ui.chg)||r[0]!==r[1]),cap=rows.slice(0,1500);
+   h+=`<div class="pn" id="df"><label><input type="checkbox" data-t="ui.chg" ${rd(L.ui.chg)?'checked':''}> Show changed lines only</label><b>${esc(f.path)}</b> <span class="m">${rows.length} rows${rows.length>1500?' (first 1500 shown)':''}</span>
+   <table><tr><th>Original</th><th>Sanitized</th></tr>${cap.map(r=>`<tr class="${r[0]!==r[1]?'c':''}"><td class="o">${esc(r[0])}</td><td class="n">${r[1]===null?'<span class="m">[removed]</span>':esc(r[1])}</td></tr>`).join('')}</table></div>`}
+  h+='</div>'}
+ if(tab==1){h+=`<div class="pn"><h2>Report</h2><table><tr><th>File</th><th>Action</th><th>Bytes</th><th>Changes</th></tr>${res.files.map(f=>`<tr><td>${esc(f.path)}</td><td>${ACTS[f.act]}</td><td>${f.size}</td><td>${Object.entries(f.counts).map(e=>e.join(': ')).join(', ')||'-'}</td></tr>`).join('')}</table>
+  <p>Unique tokens: ${Object.entries(res.tot).map(e=>e.join('=')).join(', ')||'none'}.</p>
+  <p class="wa">Before you post: search the Sanitized column for anything personal. Regex scrubbing cannot recognise every private value. Hex dumps are only safe to keep if you have checked them.</p></div>`}
+ if(tab==2){h+=`<div class="pn"><h2>Boot self-check</h2>${diag().map(r=>`<div class="${r[0]}">[${r[0]=='ok'?'PASS':'FAIL'}] ${esc(r[1])}</div>`).join('')}<h2 style="margin-top:10px">Layout (symbolic)</h2><div class="m">${['ui','opt'].map(r=>Object.keys(L[r]).map(f=>`${r}.${f} @${L[r][f]} = ${rd(L[r][f])}`).join('<br>')).join('<br>')}<br>act.a0..a${NF-1} @${L.act.a0}..${L.act['a'+(NF-1)]}<br>cust.c0..c${NC-1} @${L.cust.c0}<br>env @${L.env} tbl @${L.tbl} dir @${L.dir}</div></div>`}
+ const keep=document.activeElement&&document.activeElement.id;document.getElementById('app').innerHTML=h;
+ if(keep){const e=document.getElementById(keep);if(e&&e.type=='text')e.focus()}}
+
+/* Handlers produce intents only */
+const sym=p=>p.split('.').reduce((o,k)=>o[k],L);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)tx([{addr:sym(b.dataset.w),val:+b.dataset.v}]);
+ if(e.target.id=='zip'){const r=run(),fs=r.files.filter(f=>f.act!=2).map(f=>({name:'sanitized/'+f.path.replace(/^[^\/]*\//,''),text:f.out}));fs.length?save(zip(fs),'snap_sanitized.zip'):0}
+ if(e.target.id=='one'){const f=run().files[rd(L.ui.sel)];if(f&&f.act!=2)save(new Blob([f.out]),f.path.split('/').pop())}});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.dataset.t){const a=sym(t.dataset.t);tx([{addr:a,val:1-rd(a)}])}
+ if(t.id=='cust')tx(putCust(t.value.slice(0,NC*4)));
+ if(t.id=='dir'||t.id=='fls')load(t.files)});
+async function load(fl){SRC=[];for(const f of[...fl].sort((a,b)=>(a.webkitRelativePath||a.name).localeCompare(b.webkitRelativePath||b.name))){
+  if(!/\.(txt|md|json|nsh|log)$/i.test(f.name)||SRC.length>=NF)continue;SRC.push({path:f.webkitRelativePath||f.name,size:f.size,text:dec(await f.arrayBuffer())})}
+ tx([{addr:L.ui.n,val:SRC.length},{addr:L.ui.sel,val:0},...SRC.map((f,i)=>({addr:L.act['a'+i],val:defAct(f.path)}))])}
+render();
+</script></body></html>
