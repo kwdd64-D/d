@@ -16,6 +16,8 @@
 - Follow links down for detail.
 - Use the root README as the return point when moving between major areas.  
 
+<details>
+
 > [!note]- Local Repository Navigation
 >
 > | Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
@@ -28,6 +30,7 @@
 > | [Local Observable](../observable/README.md) | TODO | TODO | TODO |
 > | [Local Shared](../shared/README.md) | TODO | TODO | TODO |
 > | [Local Utilities](../utilities/README.md) | TODO | TODO | TODO |
+</details>
 
 <details>
 
