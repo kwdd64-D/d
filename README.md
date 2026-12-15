@@ -78,11 +78,9 @@ The Next two sections
 <details>
 <summary><b>Repository Navigation</b></summary>
 
-| Area | Responsibility | Authority and change rule | Further Details |
-| :--- | :--- | :--- | :--- |
-| **[Foundation](../foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-| **[Docs](../docs/README.md)** | D on particular substrates, plus D tools | What exists. Verify behavior before relying on it | Implementations → Observable |
-
+| Area | On GitHub | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Foundation](../foundation/README.md)** | [web](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, ... | Authoritative. ... | ... |
 </details>
 
 
