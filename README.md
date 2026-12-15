@@ -123,9 +123,14 @@ The Next two sections
 
 
 <details>
-<summary>Repository Navigation Test</summary>
- 
-<table>
+<summary>Repository Navigation</summary>
+ <!-- Online Browsing --> 
+ <table>
+  <thead>
+    <tr>
+      <th colspan="4"><i>Web Repository will only open Repository files only</i></th>
+    </tr>
+  </thead>
   <thead>
     <tr>
       <th align="left">GitHub</th>
@@ -142,14 +147,14 @@ The Next two sections
       <td>...</td>
     </tr>
   </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="4"><i>Web Repository will only open Repository files only</i></td>
-    </tr>
-  </tfoot>  
 </table>
-
+<!-- Local Browsing -->
 <table>
+  <thead>
+    <tr>
+      <th colspan="4"><i>Local links open in Obsidian only</i></th>
+    </tr>
+  </thead>
   <thead>
     <tr>
       <th align="left">Local</th>
@@ -166,13 +171,7 @@ The Next two sections
       <td>...</td>
     </tr>
   </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="4"><i>Local links open in Obsidian only</i></td>
-    </tr>
-  </tfoot>
 </table>
-
 </details>
 
 
