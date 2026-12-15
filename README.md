@@ -72,6 +72,24 @@
 </details>
 
 
+---------------
+
+
+> [!note]- Repository Navigation
+> | Local | GitHub | Responsibility | Authority and change rule | Further Details |
+> | :--- | :--- | :--- | :--- | :--- |
+> | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+
+<div class="github-only-nav">
+<details>
+<summary>GitHub Repository Navigation</summary>
+
+| GitHub | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- |
+| **[Foundation](https://github.com)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+
+</details>
+</div>
 
 
 
