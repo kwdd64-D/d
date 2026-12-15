@@ -17,7 +17,7 @@
 - Use the root README as the return point when moving between major areas.  
 
 <details open>
-<summary>Repository Navigation</summary>
+<summary>Web Repository Navigation</summary>
 
 <!-- Web Links -->
 <table width="100%">
@@ -47,6 +47,11 @@
 	</tr>	
   </tbody>
 </table>
+
+</details>
+
+<details>
+<summary>Local Repository Navigation</summary>
 
 <!-- Local Links -->
 <table width="100%">
