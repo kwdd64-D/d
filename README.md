@@ -81,11 +81,17 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">web</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">Foundation</a></td>
       <td>Intent, ...</td>
       <td>Authoritative. ...</td>
       <td>...</td>
     </tr>
+	<tr>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/docs/README.md">Docs</a></td>
+		<td>Intent, ...</td>
+		<td>Authoritative. ...</td>
+		<td>...</td>
+	</tr>	
   </tbody>
 </table>
 
@@ -105,10 +111,17 @@
   <tbody>
     <tr>
       <td><a class="internal-link" data-href="../foundation/README.md" href="../foundation/README.md">Foundation</a></td>
+      <td>Intent, architecture, governance, registers and standards for D</td>
+      <td>Authoritative. Changes are deliberate and recorded</td>
+      <td>Authority doesn't mean immune to challenge</td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../docs/README.md" href="../docs/README.md">Docs</a></td>
       <td>Intent, ...</td>
       <td>Authoritative. ...</td>
       <td>...</td>
-    </tr>
+    </tr>	
+	
   </tbody>
 </table>
 
