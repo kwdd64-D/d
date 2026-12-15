@@ -53,11 +53,20 @@
 ------------------------
 
 
+> [!note]- Repository Navigation
+>
+> | Local                                     | GitHub                                                                         | Responsibility                                                  | Authority and change rule                          | Further Details                            |
+> | ----------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |-------------------------------------------------------------------------------------------------|
+> | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+
+
 <details>
 <summary>GitHub Repository Navigation</summary>
-| Local                                     | GitHub                                                                         | Responsibility                                                  | Authority and change rule                          | Further Details                            |
-| ----------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |-------------------------------------------------------------------------------------------------|
+
+| Local | GitHub | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- | :--- |
 | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+
 </details>
 
 
