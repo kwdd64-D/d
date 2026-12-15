@@ -78,9 +78,14 @@ The Next two sections
 <details>
 <summary><b>Repository Navigation</b></summary>
 
-| Area | On GitHub | Responsibility | Authority and change rule | Further Details |
-| :--- | :--- | :--- | :--- | :--- |
-| **[Foundation](../foundation/README.md)** | [web](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, ... | Authoritative. ... | ... |
+| GitHub | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- |
+| [web](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, ... | Authoritative. ... | ... |
+
+| Local | Responsibility | Authority and change rule | Further Details |
+| :--- | :--- | :--- | :--- |
+| **[Foundation](../foundation/README.md)** | Intent, ... | Authoritative. ... | ... |
+
 </details>
 
 
