@@ -4,12 +4,12 @@
 - **Version:** 0.1.0
 - **Author:** ( )
 
-* # Purpose and Goals
+# Purpose and Goals
 
-- D is a single abstraction layer between the machine and human intent,
+- To create a single abstraction layer between the machine and human intent,
   while giving AI a deterministic view of that intent.
   
-- # GitHub Navigation  
+# Navigation  
   
 - Start with the area most relevant to your task.
 - Each area's README introduces its responsibilities and links to its contents.
@@ -17,13 +17,13 @@
 - Use the root README as the return point when moving between major areas.  
 
 <details open>
-<summary>Web Repository Navigation</summary>
+<summary >Web Repository Navigation</summary>
 
 <!-- Web Links -->
 <table width="100%">
   <thead>
     <tr>
-      <th colspan="4"><i>Web links open Repository files only</i></th>
+      <th align="center" colspan="4"><i>Web links open Repository files only</i></th>
     </tr>
     <tr>
       <th align="left" width="10%">GitHub</th>
@@ -57,7 +57,7 @@
 <table width="100%">
   <thead>
     <tr>
-      <th colspan="4"><i>Local links open in Obsidian only</i></th>
+      <th align="center" colspan="4"><i>Local links open in Obsidian only</i></th>
     </tr>
     <tr>
       <th align="left" width="10%">Local</th>
@@ -81,13 +81,13 @@
     </tr>	
     <tr>
       <td><a class="internal-link" data-href="../docs/rebuild_plan.md" href="../docs/rebuild_plan.md">Rebuild Plan</a></td>
-      <td>Intent, ...</td>
-      <td>Authoritative. ...</td>
-      <td>...</td>
+      <td>Basic Rebuild Outline</td>
+      <td></td>
+      <td></td>
     </tr>		
     <tr>
       <td><a class="internal-link" data-href="../experiments/readme.md" href="../experiments/readme.md">Experiements</a></td>
-      <td>IPre-D exploration across languages  </td>
+      <td>Pre-D exploration across languages  </td>
       <td>Not authoritative. Nothing depends on it </td>
       <td>Lab -> Iterations - Origin of exploratory work and new development </td>
     </tr>
