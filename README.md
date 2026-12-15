@@ -9,61 +9,14 @@
 - D is a single abstraction layer between the machine and human intent,
   while giving AI a deterministic view of that intent.
   
-- # Navigation  
+- # GitHub Navigation  
   
 - Start with the area most relevant to your task.
 - Each area's README introduces its responsibilities and links to its contents.
 - Follow links down for detail.
 - Use the root README as the return point when moving between major areas.  
 
-
-
-<!-- LOCAL_START -->
-> [!note]- Local Repository Navigation
->
-> | Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
-> | -------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------- |-------------------------------------------------------------------------------|
-> | [Local Foundation](../foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-> | [Local Docs](../docs/README.md) | D on particular substrates, plus D tools | What exists. Verify behavior before relying on it | Implementations → Observable - Builds and integrates working representations |
-> | [Local Rebuild Plan](../docs/rebuild_plan.md) | TODO | TODO | TODO |
-> | [Local Experiments](../experiments/README.md) | TODO | TODO | TODO |
-> | [Local Iterations](../iterations/README.md) | TODO | TODO | TODO |
-> | [Local Observable](../observable/README.md) | TODO | TODO | TODO |
-> | [Local Shared](../shared/README.md) | TODO | TODO | TODO |
-> | [Local Utilities](../utilities/README.md) | TODO | TODO | TODO |
-<!-- LOCAL_END -->
-
-
-<details>
-
-<summary>GitHub Repository Navigation</summary>
-
-| Area                                               | Responsibility                                                          | Authority and change rule                          | Further Details                                                                |
-| -------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------- |-------------------------------------------------------------------------------|
-| **[Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md)**           | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-| **[Implementations](./implementations/README.md)** | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
-| **[Observable](./observable/README.md)**           | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
-| **[Lab](./lab/README.md)**                         | Pre-D exploration across languages                                      | Not authoritative. Nothing depends on it           | Lab -> Implementations - Origin of exploratory work and new development       |
-| **[D Shared](./d_shared/README.md)**               | Shared code, audit and data used by both implementations and observable | One definition each. Coordinate changes            | Supplies reusable resources to implementations and observable                 |
-| **[D Utils](./d_utils/README.md)**                 | Supporting utilities                                                    | Helper only                                        | External Dependencies D relies upon right now                                 |
-| **[D Docs](./d_docs/README.md)**                   | Documentation about the repo and its apps                               | Reference only                                     | General Documentation                                                         |
-</details>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<details>
+<details open>
 <summary>Repository Navigation</summary>
 
 <!-- Web Links -->
@@ -117,14 +70,47 @@
     </tr>
     <tr>
       <td><a class="internal-link" data-href="../docs/README.md" href="../docs/README.md">Docs</a></td>
+      <td>Documentation about the repo and its apps  </td>
+      <td>Reference only</td>
+      <td>General Documentation</td>
+    </tr>	
+    <tr>
+      <td><a class="internal-link" data-href="../docs/rebuild_plan.md" href="../docs/rebuild_plan.md">Rebuild Plan</a></td>
       <td>Intent, ...</td>
       <td>Authoritative. ...</td>
       <td>...</td>
+    </tr>		
+    <tr>
+      <td><a class="internal-link" data-href="../experiments/readme.md" href="../experiments/readme.md">Experiements</a></td>
+      <td>IPre-D exploration across languages  </td>
+      <td>Not authoritative. Nothing depends on it </td>
+      <td>Lab -> Iterations - Origin of exploratory work and new development </td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../iterations/readme.md" href="../iterations/readme.md">Iterations</a></td>
+      <td>D on particular substrates, plus D tools </td>
+      <td>What exists. Verify behavior before relying on it </td>
+      <td>Iterations -> Observable - Builds and integrates working representations</td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../observable/readme.md" href="../observable/readme.md">Observable</a></td>
+      <td>Evidence gathered from available hardware  </td>
+      <td>Read-only. Scoped to the machine and tool version </td>
+      <td>Records demonstrated results, where warranted   </td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../shared/readme.md" href="../shared/readme.md">Shared</a></td>
+      <td>Shared code, audit and data used by both implementations and observable</td>
+      <td>One definition each. Coordinate changes </td>
+      <td>Supplies reusable resources to implementations and observable</td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../utilities/readme.md" href="../utilities/readme.md">Utilities</a></td>
+      <td>Supporting utilities</td>
+      <td>Helper only  </td>
+      <td>External Dependencies D relies upon right now </td>
     </tr>	
-	
   </tbody>
 </table>
 
 </details>
-
-
