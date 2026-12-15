@@ -28,31 +28,31 @@ brief explanation of each in the table with a link to them
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_architecture/conceptual_model/README.md">Conceptual Model</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/conceptual_model/README.md">Conceptual Model</a></td>
       <td>...</td>
       <td>A...</td>
       <td>...</td>
     </tr>
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/d_architecture/governance/README.md">Governance</a></td>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/governance/README.md">Governance</a></td>
 		<td>....</td>
 		<td>...</td>
 		<td>...</td>
 	</tr>	
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/d_architecture/implementation_standards/README.md">Implementation Standards</a></td>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/README.md">Implementation Standards</a></td>
 		<td>...</td>
 		<td>...</td>
 		<td>...</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/d_architecture/principles/README.md">Principles</a></td>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/principles/README.md">Principles</a></td>
 		<td>....</td>
 		<td>...</td>
 		<td>...</td>
 	</tr>	
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/d_architecture/registers/README.md">Registers</a></td>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/registers/README.md">Registers</a></td>
 		<td>...</td>
 		<td>...</td>
 		<td>...</td>
