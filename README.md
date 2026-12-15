@@ -75,21 +75,15 @@
 ---------------
 The Next two sections
 
-> [!note]- Repository Navigation
-> | Local | GitHub | Responsibility | Authority and change rule | Further Details |
-> | :--- | :--- | :--- | :--- | :--- |
-> | **[Foundation](../foundation/README.md)** | **[Foundation](https://github.com)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
-
-<div class="github-only-nav">
 <details>
-<summary>GitHub Repository Navigation</summary>
+<summary><b>Repository Navigation</b></summary>
 
-| GitHub | Responsibility | Authority and change rule | Further Details |
+| Area | Responsibility | Authority and change rule | Further Details |
 | :--- | :--- | :--- | :--- |
-| **[Foundation](https://github.com)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+| **[Foundation](../foundation/README.md)** | Intent, architecture, governance, registers and standards for D | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge |
+| **[Docs](../docs/README.md)** | D on particular substrates, plus D tools | What exists. Verify behavior before relying on it | Implementations → Observable |
 
 </details>
-</div>
 
 
 
