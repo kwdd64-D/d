@@ -4,28 +4,99 @@
 
 - These folders and files are intended to outline the intent, that lead to the architecture, that lead to the bedrock
 
-# Local Navigation
+<details open>
+<summary>Web Repository Navigation</summary>
 
+<!-- Web Links -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Web links open Repository files only</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">GitHub</th>
+      <th align="left" width="30%">Responsibility</th>
+      <th align="left" width="30%">Authority and change rule</th>
+      <th align="left" width="30%">Further Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_intent/README.md">Intent</a></td>
+      <td>Every thing must start with intent </td>
+      <td>A...</td>
+      <td>...</td>
+    </tr>
+	<tr>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/README.md">Architecture</a></td>
+		<td>The overall Architecture </td>
+		<td>...</td>
+		<td>...</td>
+	</tr>	
+	<tr>
+		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_bedrock/README.md">Bedrock</a></td>
+		<td>The bedrock of the modern machine </td>
+		<td>...</td>
+		<td>...</td>
+	</tr>
+<!-- Keep this and other shortcuts at the bottom -->	
+	<tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md"></td> <!-- This works correctly -->
+      <td>Return to main Readme</td>
+      <td></td>
+      <td></td>
+    </tr>		
+  </tbody>
+</table>
 
-| Area                                                                     | Responsibility                                                          | Authority and change rule                          | Futher Details                                                                |
-| ------------------------------------------------------------------------ | ----------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- |
-|[Local Intent](../d_intent/README.md)                                     | Every thing must start with intent                                      |                                                    |                                                                               | 
-|[Local Architecture](../d_architecture/README.md)                         | The overall Architecture                                                |                                                    |                                                                               | 
-|[Local Bedrock](../d_bedrock/README.md)                                   | The bedrock of the modern machine                                       |                                                    |                                                                               | 
-
-
-# Repository Navigation
-
-| Area                                                                     | Responsibility                                                          | Authority and change rule                          | Futher Details                                                                |
-| ------------------------------------------------------------------------ | ----------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [Intent](https://github.com/kwdd64-D/d/tree/main/foundation/d_intent/README.md) | Intent, architecture, governance, registers and standards for D         | Authoritative. Changes are deliberate and recorded | Authority doesn't mean immune to challenge                                    |
-| **[Architecture](https://github.com/kwdd64-D/d/tree/main/foundation/d_architecture/README.md)**                       | D on particular substrates, plus D tools                                | What exists. Verify behavior before relying on it  | Implementations -> Observable - Builds and integrates working representations |
-| **[Bedrock](https://github.com/kwdd64-D/d/tree/main/foundation/d_bedrock/README.md)**                                 | Evidence gathered from available hardware                               | Read-only. Scoped to the machine and tool version  | Records demonstrated results, where warranted                                 |
-
-
+</details>
 
 <details>
-  <summary>Click to expand</summary>
+<summary>Local Repository Navigation</summary>
 
-  Here is the hidden text. You can include **bold text**, lists, or code blocks inside.
+<!-- Local Links -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Local links open in Obsidian only</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Local</th>
+      <th align="left" width="30%">Responsibility</th>
+      <th align="left" width="30%">Authority and change rule</th>
+      <th align="left" width="30%">Further Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a class="internal-link" data-href="../d_intent/README.md" href="../d_intent/README.md">Intent</a></td>
+      <td>Every thing must start with intent </td>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <td><a class="internal-link" data-href="../d_architecture/README.md" href="../d_architecture/README.md">Architecture</a></td>
+      <td>The overall Architecture </td>
+      <td>...</td>
+      <td>...</td>
+    </tr>	
+    <tr>
+      <td><a class="internal-link" data-href="../d_bedrock/README.md" href="../d_bedrock/README.md">Bedrock</a></td>
+      <td>The bedrock of the modern machine </td>
+      <td>...</td>
+      <td>...</td>
+    </tr>	
+<!-- Keep this and other shortcuts at the bottom -->	
+	<tr>
+      <td><a class="internal-link" data-href="/README.md" href="/README.md">Home</a></td> <!-- This works correctly -->
+      <td>Return to main Readme</td>
+      <td></td>
+      <td></td>
+    </tr>	
+  </tbody>
+</table>
+
 </details>
+
+
+
