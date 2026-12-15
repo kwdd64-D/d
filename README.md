@@ -124,11 +124,11 @@ The Next two sections
 
 <details>
 <summary>Repository Navigation</summary>
- <!-- Online Browsing --> 
+ <!-- Web Links --> 
  <table>
   <thead>
     <tr>
-      <th colspan="4"><i>Web Repository will only open Repository files only</i></th>
+      <th colspan="4"><i>Web links open Repository files only</i></th>
     </tr>
   </thead>
   <thead>
@@ -148,7 +148,7 @@ The Next two sections
     </tr>
   </tbody>
 </table>
-<!-- Local Browsing -->
+<!-- Local Links -->
 <table>
   <thead>
     <tr>
