@@ -41,7 +41,7 @@
 	</tr>
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md"></td> <!-- This works correctly -->
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">Home</a></td> <!-- This works correctly -->
       <td>Return to main Readme</td>
       <td></td>
       <td></td>
