@@ -106,5 +106,6 @@ The Next two sections
 > Content here (expanded by default)
 
 
-
+> [!note]- Title
+> Hidden content
 
