@@ -115,31 +115,31 @@
       <td></td>
     </tr>		
     <tr>
-      <td><a class="internal-link" data-href="../experiments/readme.md">Experiments</a></td>
+      <td><a class="internal-link" data-href="../experiments/README.md">Experiments</a></td>
       <td>Pre-D exploration across languages  </td>
       <td>Not authoritative. Nothing depends on it </td>
       <td>Lab -> Iterations - Origin of exploratory work and new development </td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../iterations/readme.md">Iterations</a></td>
+      <td><a class="internal-link" data-href="../iterations/README.md">Iterations</a></td>
       <td>D on particular substrates, plus D tools </td>
       <td>What exists. Verify behavior before relying on it </td>
       <td>Iterations -> Observable - Builds and integrates working representations</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../observable/readme.md">Observable</a></td>
+      <td><a class="internal-link" data-href="../observable/README.md">Observable</a></td>
       <td>Evidence gathered from available hardware  </td>
       <td>Read-only. Scoped to the machine and tool version </td>
       <td>Records demonstrated results, where warranted   </td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../shared/readme.md">Shared</a></td>
+      <td><a class="internal-link" data-href="../shared/README.md">Shared</a></td>
       <td>Shared code, audit and data used by both implementations and observable</td>
       <td>One definition each. Coordinate changes </td>
       <td>Supplies reusable resources to implementations and observable</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../utilities/readme.md">Utilities</a></td>
+      <td><a class="internal-link" data-href="../utilities/README.md">Utilities</a></td>
       <td>Supporting utilities</td>
       <td>Helper only  </td>
       <td>External Dependencies D relies upon right now </td>
