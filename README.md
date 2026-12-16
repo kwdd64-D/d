@@ -10,7 +10,7 @@
       <th align="left" width="10%">Date</th>
       <th align="left" width="20%">Version</th>
       <th align="left" width="20%">Author</th>
-      <th align="left" width="50%">Project Location</th>
+      <th align="left" width="50%">Project & File Location</th>
     </tr>
   </thead>
   <tbody>
