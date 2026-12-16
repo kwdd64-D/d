@@ -69,26 +69,26 @@
   </thead>
   <tbody>
     <tr>
-      <td><a class="internal-link" data-href="../d_intent/README.md" href="../d_intent/README.md">Intent</a></td>
+      <td><a class="internal-link" data-href="../d_intent/README.md">Intent</a></td>
       <td>Every thing must start with intent </td>
       <td>...</td>
       <td>...</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../d_architecture/README.md" href="../d_architecture/README.md">Architecture</a></td>
+      <td><a class="internal-link" data-href="../d_architecture/README.md">Architecture</a></td>
       <td>The overall Architecture </td>
       <td>...</td>
       <td>...</td>
     </tr>	
     <tr>
-      <td><a class="internal-link" data-href="../d_bedrock/README.md" href="../d_bedrock/README.md">Bedrock</a></td>
+      <td><a class="internal-link" data-href="../d_bedrock/README.md">Bedrock</a></td>
       <td>The bedrock of the modern machine </td>
       <td>...</td>
       <td>...</td>
     </tr>	
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
-      <td><a class="internal-link" data-href="/README.md" href="/README.md">Home</a></td> <!-- This works correctly -->
+      <td><a class="internal-link" data-href="/README.md">Home</a></td> <!-- This works correctly -->
       <td>Return to main Readme</td>
       <td></td>
       <td></td>
