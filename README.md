@@ -26,18 +26,25 @@
 </table>
 
 </details>
-
-# Purpose and Goals
-
-- To create a single abstraction layer between the machine and human intent,
-  while giving AI a deterministic view of that intent.
   
-# Navigation  
+<details open>
 
-- Start with the area most relevant to your task.
-- Each area's README introduces its responsibilities and links to its contents.
-- Follow links down for detail.
-- Use the root README as the return point when moving between major areas.  
+<summary><h1>Purpose and Goals</h1></summary>
+
+<ul>To create a single abstraction layer between the machine and human intent,
+while giving AI a deterministic view of that intent.</ul>
+
+</details>  
+
+<details open>
+<summary><h1>Navigation</h1></summary>
+
+<ul>Start with the area most relevant to your task. </ul>
+<ul>Each area's README introduces its responsibilities and links to its contents. </ul>
+<ul>Follow links down for detail. </ul>
+<ul>Use the root README as the return point when moving between major areas. </ul>
+
+</details>
 
 <details open>
 <summary ><h1>Web Repository Navigation</h1></summary>
