@@ -1,4 +1,4 @@
-<details open><h1>
+<details open>
 <summary><h1>Project: D</h1></summary>
 
 <table width="100%">
@@ -23,7 +23,7 @@
   </tbody>
 </table>
 
-</h1></details>
+</details>
 
 # Purpose and Goals
 
