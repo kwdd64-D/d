@@ -1,4 +1,4 @@
-# Local GitHub Clone - "D:\d\README.md"
+<!-- Local GitHub Clone - "D:\d\README.md" -->
 
 - **Date:** 12/14/26
 - **Version:** 0.1.0
