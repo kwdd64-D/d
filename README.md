@@ -18,7 +18,7 @@
       <td>12/14/26</td>
       <td>0.1.0</td>
       <td>( )</td>
-      <td>D:\d\README.md</td>
+      <td>d\README.md</td>
     </tr>
   </tbody>
 </table>
@@ -107,7 +107,7 @@
       <td></td>
     </tr>		
     <tr>
-      <td><a class="internal-link" data-href="../experiments/readme.md">Experiements</a></td>
+      <td><a class="internal-link" data-href="../experiments/readme.md">Experiments</a></td>
       <td>Pre-D exploration across languages  </td>
       <td>Not authoritative. Nothing depends on it </td>
       <td>Lab -> Iterations - Origin of exploratory work and new development </td>
