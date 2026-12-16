@@ -1,4 +1,6 @@
+
 <details open>
+
 <summary><h1>Project: D</h1></summary>
 
 <table width="100%">
