@@ -1,5 +1,5 @@
 <details open>
-<summary >Project: D</summary>
+<summary><h1>Project: D</h1></summary>
 
 <table width="100%">
   <thead>
