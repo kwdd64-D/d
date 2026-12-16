@@ -1,8 +1,29 @@
-<!-- Local GitHub Clone - "D:\d\README.md" -->
+<details open>
+<summary >Project: D</summary>
 
-- **Date:** 12/14/26
-- **Version:** 0.1.0
-- **Author:** ( )
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="30%">Version</th>
+      <th align="left" width="30%">Author</th>
+      <th align="left" width="30%">Project Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>D:\d\README.md</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
 
 # Purpose and Goals
 
