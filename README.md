@@ -3,9 +3,9 @@
 
 # Welcome to D
 
-| Date | Version | Author | Folder & File Location
+| Date | Version | Author | Folder & File Location |
 | :--- | :---: | ---: | ---: |
-| 12/14/26 | 0.1.0 | ( ) | d\README.md
+| 12/14/26 | 0.1.0 | ( ) | d\README.md |
 
 # Purpose, Goal, and Status
 
@@ -15,12 +15,33 @@
 
 - Please refer to <a class="internal-link" data-href="../shared/status/status.md">Status.md</a> for the current status of D.
 
-<summary><h1>Navigation</h1></summary>
+# Navigation
 
 - Start with the area most relevant to your task.
 - Each area's README introduces its responsibilities and links to its contents.
 - Follow links down for detail.
 - Use the root README as the return point when moving between major areas.
+
+# Web Repository Navigation II
+
+| Local | Responsibility | Authority and change rule | Further Details |
+| :--- | :---: | ---: | ---: |
+| [Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authority and change rule | Authority doesn't mean immune to challenge |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <details open>
 <!-- Web Links -->
@@ -55,6 +76,21 @@
 </table>
 
 </details>
+
+
+
+
+
+
+
+
+
+# Local Repository Navigation II
+
+| Local | Responsibility | Authority and change rule | Further Details |
+| :--- | :---: | ---: | ---: |
+| [Foundation](foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authority and change rule | Authority doesn't mean immune to challenge |
+
 
 <details>
 <!-- Local Links -->
