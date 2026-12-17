@@ -23,25 +23,16 @@
   </tbody>
 </table>
 
-
-<details open>
-<!-- Purpose and Goals -->
 <summary><h1>Purpose and Goals</h1></summary>
 
 <ul> To create a single abstraction layer between the machine and human intent, while giving AI a deterministic view of that intent. </ul>
 
-</details>  
-
-<details open>
-<!-- Navigation Details -->
 <summary><h1>Navigation</h1></summary>
 
 <ul> Start with the area most relevant to your task. </ul>
 <ul> Each area's README introduces its responsibilities and links to its contents. </ul>
 <ul> Follow links down for detail. </ul>
 <ul> Use the root README as the return point when moving between major areas. </ul>
-
-</details>
 
 <details open>
 <!-- Web Links -->
