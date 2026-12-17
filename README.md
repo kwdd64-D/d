@@ -1,4 +1,6 @@
 
+![SEBANNER](Resources/D_1280x384.png)
+
 <summary><h1>Project: D</h1></summary>
 
 <table width="100%">
