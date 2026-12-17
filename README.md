@@ -4,16 +4,14 @@
 # Welcome to D
 
 | Date | Version | Author | Folder & File Location |
-| :--- | :---: | ---: | ---: |
+| :--- | :---: | :---: | ---: |
 | 12/14/26 | 0.1.0 | ( ) | d\README.md |
 
-# Purpose, Goal, and Status
+# Purpose and Goals
 
 - The purpose of D is to create a single abstraction layer between the machine and human intent, while giving AI a deterministic view of that intent.
 
 - The goal of D is to allow a single person to understand the machine and software that enables it to compute regardless of the substrate D is implemented upon.
-
-- Please refer to <a class="internal-link" data-href="../shared/status/status.md">Status.md</a> for the current status of D.
 
 # Navigation
 
@@ -22,27 +20,6 @@
 - Follow links down for detail.
 - Use the root README as the return point when moving between major areas.
 
-# Web Repository Navigation II
-
-| Local | Responsibility | Authority and change rule | Further Details |
-| :--- | :---: | ---: | ---: |
-| [Foundation](https://github.com/kwdd64-D/d/blob/main/foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authority and change rule | Authority doesn't mean immune to challenge |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <details open>
 <!-- Web Links -->
 <summary ><h1>Web Repository Navigation</h1></summary>
@@ -50,8 +27,11 @@
 <table width="100%">
   <thead>
     <tr>
-      <th align="center" colspan="4"><i>Web links open Repository files only</i></th>
+      <th align="center" colspan="4"><i>Web links open Repository files only</i></th> 
     </tr>
+    <tr>
+      <th align="center" colspan="4"><i>Please refer to <a href="https://github.com/kwdd64-D/d/blob/main/shared/status/status.md">Status.md</a> for the current status of D.</i></th>
+    </tr>	
     <tr>
       <th align="left" width="10%">GitHub</th>
       <th align="left" width="30%">Responsibility</th>
@@ -62,35 +42,56 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/README.md">Foundation</a></td>
-      <td>Intent, ...</td>
-      <td>Authoritative. ...</td>
-      <td>...</td>
+      <td>Intent, architecture, governance, registers and standards for D</td>
+      <td>Authoritative. Changes are deliberate and recorded</td>
+      <td>Authority doesn't mean immune to challenge</td>
     </tr>
 	<tr>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/docs/README.md">Docs</a></td>
-		<td>Intent, ...</td>
-		<td>Authoritative. ...</td>
-		<td>...</td>
+	  <td><a href="https://github.com/kwdd64-D/d/blob/main/docs/README.md">Docs</a></td>
+      <td>Documentation about the repo and its apps  </td>
+      <td>Reference only</td>
+      <td>General Documentation</td>
 	</tr>	
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/docs/rebuild_plan.md">Rebuild Plan</a></td>
+      <td>Basic Rebuild Outline</td>
+      <td></td>
+      <td></td>
+    </tr>		
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/experiments/README.md">Experiments</a></td>
+      <td>Pre-D exploration across languages  </td>
+      <td>Not authoritative. Nothing depends on it </td>
+      <td>Lab -> Iterations - Origin of exploratory work and new development </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/README.md">Iterations</a></td>
+      <td>D on particular substrates, plus D tools </td>
+      <td>What exists. Verify behavior before relying on it </td>
+      <td>Iterations -> Observable - Builds and integrates working representations</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/observable/README.md">Observable</a></td>
+      <td>Evidence gathered from available hardware  </td>
+      <td>Read-only. Scoped to the machine and tool version </td>
+      <td>Records demonstrated results, where warranted   </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/shared/README.md">Shared</a></td>
+      <td>Shared code, audit and data used by both implementations and observable</td>
+      <td>One definition each. Coordinate changes </td>
+      <td>Supplies reusable resources to implementations and observable</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/kwdd64-D/d/tree/main/utilities#readme">Utilities</a></td>
+      <td>Supporting utilities</td>
+      <td>Helper only  </td>
+      <td>External Dependencies D relies upon right now </td>
+    </tr>	
   </tbody>
 </table>
 
 </details>
-
-
-
-
-
-
-
-
-
-# Local Repository Navigation II
-
-| Local | Responsibility | Authority and change rule | Further Details |
-| :--- | :---: | ---: | ---: |
-| [Foundation](foundation/README.md) | Intent, architecture, governance, registers and standards for D | Authority and change rule | Authority doesn't mean immune to challenge |
-
 
 <details>
 <!-- Local Links -->
@@ -101,6 +102,9 @@
     <tr>
       <th align="center" colspan="4"><i>Local links open in Obsidian only</i></th>
     </tr>
+    <tr>
+      <th align="center" colspan="4"><i>Please refer to <a class="internal-link" data-href="../shared/status/status.md">Status.md</a> for the current status of D.</i></th>
+    </tr>	
     <tr>
       <th align="left" width="10%">Local</th>
       <th align="left" width="30%">Responsibility</th>
@@ -114,7 +118,7 @@
       <td>Intent, architecture, governance, registers and standards for D</td>
       <td>Authoritative. Changes are deliberate and recorded</td>
       <td>Authority doesn't mean immune to challenge</td>
-    </tr>
+    </tr>  
     <tr>
       <td><a class="internal-link" data-href="../docs/README.md">Docs</a></td>
       <td>Documentation about the repo and its apps  </td>
@@ -156,7 +160,7 @@
       <td>Supporting utilities</td>
       <td>Helper only  </td>
       <td>External Dependencies D relies upon right now </td>
-    </tr>	
+    </tr>
   </tbody>
 </table>
 
