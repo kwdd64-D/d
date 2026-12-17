@@ -1,6 +1,4 @@
 
-<details open>
-
 <summary><h1>Project: D</h1></summary>
 
 <table width="100%">
@@ -25,10 +23,9 @@
   </tbody>
 </table>
 
-</details>
 
 <details open>
-
+<!-- Purpose and Goals -->
 <summary><h1>Purpose and Goals</h1></summary>
 
 <ul> To create a single abstraction layer between the machine and human intent, while giving AI a deterministic view of that intent. </ul>
@@ -36,6 +33,7 @@
 </details>  
 
 <details open>
+<!-- Navigation Details -->
 <summary><h1>Navigation</h1></summary>
 
 <ul> Start with the area most relevant to your task. </ul>
@@ -46,9 +44,9 @@
 </details>
 
 <details open>
+<!-- Web Links -->
 <summary ><h1>Web Repository Navigation</h1></summary>
 
-<!-- Web Links -->
 <table width="100%">
   <thead>
     <tr>
@@ -80,9 +78,9 @@
 </details>
 
 <details>
+<!-- Local Links -->
 <summary><h1>Local Repository Navigation</h1></summary>
 
-<!-- Local Links -->
 <table width="100%">
   <thead>
     <tr>
@@ -148,3 +146,4 @@
 </table>
 
 </details>
+
