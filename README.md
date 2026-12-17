@@ -1,42 +1,26 @@
 
 ![SEBANNER](shared/resources/D_1280x384.png)
 
+# Welcome to D
 
+| Date | Version | Author | Folder & File Location
+| :--- | :---: | ---: | ---: |
+| 12/14/26 | 0.1.0 | ( ) | d\README.md
 
-<summary><h1>Project: D</h1></summary>
+# Purpose, Goal, and Status
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="center" colspan="4"><i>Details</i></th>
-    </tr>
-    <tr>
-      <th align="left" width="10%">Date</th>
-      <th align="left" width="20%">Version</th>
-      <th align="left" width="20%">Author</th>
-      <th align="left" width="50%">Folder & File Locations</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>12/14/26</td>
-      <td>0.1.0</td>
-      <td>( )</td>
-      <td>d\README.md</td>
-    </tr>
-  </tbody>
-</table>
+- The purpose of D is to create a single abstraction layer between the machine and human intent, while giving AI a deterministic view of that intent.
 
-<summary><h1>Purpose and Goals</h1></summary>
+- The goal of D is to allow a single person to understand the machine and software that enables it to compute regardless of the substrate D is implemented upon.
 
-<ul> To create a single abstraction layer between the machine and human intent, while giving AI a deterministic view of that intent. </ul>
+- Please refer to <a class="internal-link" data-href="../shared/status/status.md">Status.md</a> for the current status of D.
 
 <summary><h1>Navigation</h1></summary>
 
-<ul> Start with the area most relevant to your task. </ul>
-<ul> Each area's README introduces its responsibilities and links to its contents. </ul>
-<ul> Follow links down for detail. </ul>
-<ul> Use the root README as the return point when moving between major areas. </ul>
+- Start with the area most relevant to your task.
+- Each area's README introduces its responsibilities and links to its contents.
+- Follow links down for detail.
+- Use the root README as the return point when moving between major areas.
 
 <details open>
 <!-- Web Links -->
