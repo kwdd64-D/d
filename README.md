@@ -1,5 +1,7 @@
 
-![SEBANNER](resources/D_1280x384.png)
+![SEBANNER](shared/resources/D_1280x384.png)
+
+
 
 <summary><h1>Project: D</h1></summary>
 
