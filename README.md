@@ -20,7 +20,14 @@
 - Follow links down for detail.
 - Use the root README as the return point when moving between major areas.
 
-<details open>
+- # TIP
+
+- Switching to Offline / Local View:
+- To make the local repository open by default, move the `open` attribute from the Web Repository Navigation `<details>` tag to the Local Repository Navigation tag:
+- Online (Default): `<details name="nav" open>` (Web) / `<details name="nav">` (Local)
+- Offline: `<details name="nav">` (Web) / `<details name="nav" open>` (Local)
+
+<details name="nav" open>
 <!-- Web Links -->
 <summary ><h1>Web Repository Navigation</h1></summary>
 
@@ -93,7 +100,7 @@
 
 </details>
 
-<details>
+<details name="nav">
 <!-- Local Links -->
 <summary><h1>Local Repository Navigation</h1></summary>
 
