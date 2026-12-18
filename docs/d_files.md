@@ -1,10 +1,10 @@
 # d - File List 
  
-Generated: Mon 12/14/2026 21:10:33.04 
+Generated: Thu 12/17/2026  7:31:04.84 
  
 ``` 
 Folder PATH listing for volume D - Disposable
-Volume serial number is 0000013C 2E70:9957
+Volume serial number is 000001A7 2E70:9957
 D:\D
 |   README.md
 |   
@@ -13,6 +13,7 @@ D:\D
 |       appearance.json
 |       core-plugins.json
 |       graph.json
+|       page-preview.json
 |       workspace.json
 |       
 +---docs
@@ -83,7 +84,6 @@ D:\D
 |   |   |       software_computation.md
 |   |   |       software_foundation.md
 |   |   |       
-|   |   +---D64-Project
 |   |   +---governance
 |   |   |       accountability.md
 |   |   |       accountability_.md
@@ -131,6 +131,10 @@ D:\D
 |   \---d_intent
 |           README.md
 |           
++---governance
+|       hardware_capability.md
+|       
++---implementations
 +---iterations
 |   |   README.md
 |   |   
@@ -221,346 +225,15 @@ D:\D
 |                   README.md
 |                   validate-bundle.sh
 |                   
++---lab
 +---observable
-|   |   README.md
-|   |   
-|   +---architeture
-|   |   |   README.md
-|   |   |   
-|   |   +---fpga
-|   |   |   |   README.md
-|   |   |   |   
-|   |   |   \---ULX3S
-|   |   |       |   README.md
-|   |   |       |   
-|   |   |       +---d_fpga_ternary_keyboard
-|   |   |       |       README.md
-|   |   |       |       
-|   |   |       \---d_fpga_ternary_workspace
-|   |   |               README.md
-|   |   |               
-|   |   \---x86_64
-|   |       |   README.md
-|   |       |   
-|   |       +---acpi
-|   |       |       README.md
-|   |       |       
-|   |       +---boot
-|   |       |       README.md
-|   |       |       
-|   |       +---drivers
-|   |       |       README.md
-|   |       |       
-|   |       +---environment
-|   |       |       README.md
-|   |       |       
-|   |       +---esp
-|   |       |       README.md
-|   |       |       
-|   |       +---hardware
-|   |       |       README.md
-|   |       |       
-|   |       +---memory
-|   |       |       README.md
-|   |       |       
-|   |       +---raw
-|   |       |       README.md
-|   |       |       
-|   |       +---security
-|   |       |       README.md
-|   |       |       
-|   |       +---smbios
-|   |       |       README.md
-|   |       |       
-|   |       +---storage
-|   |       |       README.md
-|   |       |       
-|   |       \---uefi
-|   |               README.md
-|   |               
-|   \---scans
-|       |   README.md
-|       |   
-|       +---SNAP_1
-|       |   |   b550m_gaming_x_wifi6.md
-|       |   |   README.md
-|       |   |   snap_1_directory.md
-|       |   |   specs.md
-|       |   |   support.md
-|       |   |   
-|       |   +---00_SUMMARY
-|       |   |       FILE_REPORT.txt
-|       |   |       SNAP_SUMMARY.txt
-|       |   |       
-|       |   +---01_UEFI
-|       |   |       console_mode.txt
-|       |   |       mapping_verbose.txt
-|       |   |       shell_version.txt
-|       |   |       uefi_variables.txt
-|       |   |       
-|       |   +---02_HARDWARE
-|       |   |       devices.txt
-|       |   |       device_tree.txt
-|       |   |       handles_verbose.txt
-|       |   |       pci.txt
-|       |   |       
-|       |   +---03_STORAGE
-|       |   |       filesystem_map.txt
-|       |   |       filesystem_map_refresh.txt
-|       |   |       storage_device_candidates.txt
-|       |   |       
-|       |   +---04_MEMORY
-|       |   |       memory_map.txt
-|       |   |       
-|       |   +---05_SMBIOS
-|       |   |       smbios.txt
-|       |   |       
-|       |   +---06_BOOT
-|       |   |       BootCurrent.txt
-|       |   |       BootNext.txt
-|       |   |       BootOrder.txt
-|       |   |       boot_configuration.txt
-|       |   |       
-|       |   +---07_DRIVERS
-|       |   |       drivers.txt
-|       |   |       driver_devices.txt
-|       |   |       
-|       |   +---08_ENVIRONMENT
-|       |   |       aliases.txt
-|       |   |       available_commands.txt
-|       |   |       environment.txt
-|       |   |       
-|       |   +---10_ACPI
-|       |   |       acpiview_table_list.txt
-|       |   |       acpiview_usage.txt
-|       |   |       acpi_tables.txt
-|       |   |       APIC.txt
-|       |   |       BGRT.txt
-|       |   |       DBG2.txt
-|       |   |       DSDT.txt
-|       |   |       FACP.txt
-|       |   |       MCFG.txt
-|       |   |       RSDP.txt
-|       |   |       SPCR.txt
-|       |   |       SSDT.txt
-|       |   |       TPM2.txt
-|       |   |       WPBT.txt
-|       |   |       XSDT.txt
-|       |   |       
-|       |   +---11_SECURITY
-|       |   |       db.txt
-|       |   |       dbx.txt
-|       |   |       KEK.txt
-|       |   |       PK.txt
-|       |   |       SecureBoot.txt
-|       |   |       SetupMode.txt
-|       |   |       
-|       |   +---12_ESP
-|       |   |       FS0_EFI_listing.txt
-|       |   |       FS3_EFI_listing.txt
-|       |   |       FS6_EFI_listing.txt
-|       |   |       
-|       |   +---99_RAW
-|       |   |       devices.txt
-|       |   |       devtree.txt
-|       |   |       dh.txt
-|       |   |       dmpstore.txt
-|       |   |       drivers.txt
-|       |   |       map.txt
-|       |   |       memmap.txt
-|       |   |       pci.txt
-|       |   |       smbiosview.txt
-|       |   |       
-|       |   \---images
-|       |           B550M GAMING X WIFI6 (Rev. 1.0_1.1) - 12-05-26 at 13-55-11 - GIGABYTE Global.jpg
-|       |           B550M GAMING X WIFI6 (Rev. 1.0_1.1) - 12-05-26 at 14-00-21 - GIGABYTE Global.jpg
-|       |           B550M GAMING X WIFI6 (Rev. 1.0_1.1) - 12-05-26 at 14-00-34 - GIGABYTE Global.jpg
-|       |           B550M GAMING X WIFI6 (Rev. 1.0_1.1) - 12-05-26 at 14-00-53 - GIGABYTE Global.jpg
-|       |           B550M GAMING X WIFI6_01.jpg
-|       |           B550M GAMING X WIFI6_02.jpg
-|       |           B550M GAMING X WIFI6_03.jpg
-|       |           B550M GAMING X WIFI6_04.jpg
-|       |           
-|       +---SNAP_2
-|       |   |   hp_prodesk_g2_desktop_mini.md
-|       |   |   
-|       |   +---00_SUMMARY
-|       |   |       FILE_REPORT.txt
-|       |   |       SNAP_SUMMARY.txt
-|       |   |       
-|       |   +---01_UEFI
-|       |   |       console_mode.txt
-|       |   |       mapping_verbose.txt
-|       |   |       shell_version.txt
-|       |   |       uefi_variables.txt
-|       |   |       
-|       |   +---02_HARDWARE
-|       |   |       devices.txt
-|       |   |       device_tree.txt
-|       |   |       handles_verbose.txt
-|       |   |       pci.txt
-|       |   |       
-|       |   +---03_STORAGE
-|       |   |       filesystem_map.txt
-|       |   |       filesystem_map_refresh.txt
-|       |   |       storage_device_candidates.txt
-|       |   |       
-|       |   +---04_MEMORY
-|       |   |       memory_map.txt
-|       |   |       
-|       |   +---05_SMBIOS
-|       |   |       smbios.txt
-|       |   |       
-|       |   +---06_BOOT
-|       |   |       BootCurrent.txt
-|       |   |       BootNext.txt
-|       |   |       BootOrder.txt
-|       |   |       boot_configuration.txt
-|       |   |       
-|       |   +---07_DRIVERS
-|       |   |       drivers.txt
-|       |   |       driver_devices.txt
-|       |   |       
-|       |   +---08_ENVIRONMENT
-|       |   |       aliases.txt
-|       |   |       available_commands.txt
-|       |   |       environment.txt
-|       |   |       
-|       |   +---10_ACPI
-|       |   |       acpiview_table_list.txt
-|       |   |       acpiview_usage.txt
-|       |   |       acpi_tables.txt
-|       |   |       APIC.txt
-|       |   |       BGRT.txt
-|       |   |       DBG2.txt
-|       |   |       DSDT.txt
-|       |   |       FACP.txt
-|       |   |       MCFG.txt
-|       |   |       RSDP.txt
-|       |   |       SPCR.txt
-|       |   |       SSDT.txt
-|       |   |       TPM2.txt
-|       |   |       WPBT.txt
-|       |   |       XSDT.txt
-|       |   |       
-|       |   +---11_SECURITY
-|       |   |       db.txt
-|       |   |       dbx.txt
-|       |   |       KEK.txt
-|       |   |       PK.txt
-|       |   |       SecureBoot.txt
-|       |   |       SetupMode.txt
-|       |   |       
-|       |   +---12_ESP
-|       |   |       FS0_EFI_listing.txt
-|       |   |       FS1_EFI_listing.txt
-|       |   |       FS4_EFI_listing.txt
-|       |   |       
-|       |   \---99_RAW
-|       |           devices.txt
-|       |           devtree.txt
-|       |           dh.txt
-|       |           dmpstore.txt
-|       |           drivers.txt
-|       |           map.txt
-|       |           memmap.txt
-|       |           pci.txt
-|       |           smbiosview.txt
-|       |           
-|       \---SNAP_3
-|           |   lenovo_thinkcentre_m73.md
-|           |   
-|           +---00_SUMMARY
-|           |       FILE_REPORT.txt
-|           |       SNAP_SUMMARY.txt
-|           |       
-|           +---01_UEFI
-|           |       console_mode.txt
-|           |       mapping_verbose.txt
-|           |       shell_version.txt
-|           |       uefi_variables.txt
-|           |       
-|           +---02_HARDWARE
-|           |       devices.txt
-|           |       device_tree.txt
-|           |       handles_verbose.txt
-|           |       pci.txt
-|           |       
-|           +---03_STORAGE
-|           |       filesystem_map.txt
-|           |       filesystem_map_refresh.txt
-|           |       storage_device_candidates.txt
-|           |       
-|           +---04_MEMORY
-|           |       memory_map.txt
-|           |       
-|           +---05_SMBIOS
-|           |       smbios.txt
-|           |       
-|           +---06_BOOT
-|           |       BootCurrent.txt
-|           |       BootNext.txt
-|           |       BootOrder.txt
-|           |       boot_configuration.txt
-|           |       
-|           +---07_DRIVERS
-|           |       drivers.txt
-|           |       driver_devices.txt
-|           |       
-|           +---08_ENVIRONMENT
-|           |       aliases.txt
-|           |       available_commands.txt
-|           |       environment.txt
-|           |       
-|           +---10_ACPI
-|           |       acpiview_table_list.txt
-|           |       acpiview_usage.txt
-|           |       acpi_tables.txt
-|           |       APIC.txt
-|           |       BGRT.txt
-|           |       DBG2.txt
-|           |       DSDT.txt
-|           |       FACP.txt
-|           |       MCFG.txt
-|           |       RSDP.txt
-|           |       SPCR.txt
-|           |       SSDT.txt
-|           |       TPM2.txt
-|           |       WPBT.txt
-|           |       XSDT.txt
-|           |       
-|           +---11_SECURITY
-|           |       db.txt
-|           |       dbx.txt
-|           |       KEK.txt
-|           |       PK.txt
-|           |       SecureBoot.txt
-|           |       SetupMode.txt
-|           |       
-|           +---12_ESP
-|           |       FS0_EFI_listing.txt
-|           |       FS1_EFI_listing.txt
-|           |       
-|           \---99_RAW
-|                   devices.txt
-|                   devtree.txt
-|                   dh.txt
-|                   dmpstore.txt
-|                   drivers.txt
-|                   map.txt
-|                   memmap.txt
-|                   pci.txt
-|                   smbiosview.txt
-|                   
+|       README.md
+|       
 +---shared
 |   |   README.md
 |   |   
 |   +---audit
 |   |       collaborative_Investigation.md
-|   |       README.md
-|   |       
-|   +---core
-|   +---data
 |   |       README.md
 |   |       
 |   +---fpga
@@ -570,8 +243,11 @@ D:\D
 |   |           README.md
 |   |           
 |   \---x86_64
-|           README.md
-|           
+|       |   README.md
+|       |   
+|       \---data
+|               README.md
+|               
 \---utilities
     |   README.md
     |   
