@@ -1,33 +1,45 @@
-# "D:\d\foundation\d_architecture\implementation_standards\README.md"
 
-## Part III — Implementation Standards & Technical Patterns
+<summary><h1>Part III — Implementation Standards & Technical Patterns</h1></summary>
 
-This should become a brief readme for
-
-boot_negotiation
-host_substrate_abi
-memory_layout
-shared_primitives_layout
-tables_assets_facts
-
-brief explanation of each and a link to them
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="20%">Version</th>
+      <th align="left" width="20%">Author</th>
+      <th align="left" width="50%">Project & File Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>d\foundation\d_architecture\implementation_standards\README.md</td>
+    </tr>
+  </tbody>
+</table>
 
 # Boot Negotiation
 
-* **[Boot Negotiation ](./boot_negotiation.md)** 
+<a class="internal-link" data-href="../implementation_standards/boot_negotiation.md">Boot negotiation</a>
 
 # Host Substrate ABI
 
-* **[Host Substrate ABI](./host_substrate_abi.md)** 
+<a class="internal-link" data-href="../implementation_standards/host_substrate_abi.md">Host Substrate ABI</a>
 
 # Memory Layout
 
-* **[Memory Layout ](./memory_layout.md)** 
+<a class="internal-link" data-href="../implementation_standards/memory_layout.md">Memory Layouts</a>
 
 # Shared Primitives Layout
 
-* **[Shared Primitives Layout](./shared_primitives_layout.md)** 
+<a class="internal-link" data-href="../implementation_standards/shared_primitives_layout.md">Shared Primitives Layout</a>
 
 # Tables Assests Facts
 
-* **[Tables Assests Facts](./tables_assets_facts.md)** 
+<a class="internal-link" data-href="../implementation_standards/tables_assets_facts.md">Tables Assets Facts</a>
+

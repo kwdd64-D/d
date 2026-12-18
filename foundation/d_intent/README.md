@@ -58,4 +58,8 @@ D is a deterministically discerning disposal process that deciphers what must be
 
 # Closing
 
-- There is only one domain, the domain of the Machine
+- There is only one domain, the domain of the Machine.
+- The human domain relies upon the Machine; the Machine does not rely upon the human domain, it utilizes an encode layer to enable the human domain to exist.
+- The Machine became the invariant, the immutable truth of D; stripping everything optional away, only the physical reality of the Machine and the disposal process remained.
+- The scaffolding fell away, one piece at a time, revealing the skeleton of the Machine power, reset, and a clock source.
+

@@ -1,6 +1,27 @@
-# "D:\d\foundation\d_architecture\implementation_standards\shared_primitives_layout.md"
 
-### 11. Shared Primitives & Organizational Layout
+<summary><h1>11. Shared Primitives & Organizational Layout</h1></summary>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="20%">Version</th>
+      <th align="left" width="20%">Author</th>
+      <th align="left" width="50%">Project & File Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>d\foundation\d_architecture\implementation_standards\shared_primitives_layout.md</td>
+    </tr>
+  </tbody>
+</table>
 
 - **`AREA` Record (`contracts/spatial.inc`):** 32-byte spatial-domain record (`x, y, z, w, h, d, color, spare`) enabling shift-based indexing (`index * 32 = shl reg, 5`). Keep scoped to spatial/rendering domains rather than treating it as a universal foundational primitive.
 - **Organizational Directory Map** *(organizational scaffolding; architecture determines ownership, not folder names)*:
@@ -41,3 +62,4 @@ D:\D\
 ├── d_uefi_snap\                # UEFI Shell diagnostic snapshot bundle (startup.nsh)
 └── tools\                      # Host-side build, table generation, PE audit & validation
 ```
+

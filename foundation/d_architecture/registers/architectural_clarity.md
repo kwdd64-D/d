@@ -1,8 +1,29 @@
-# "D:\d\foundation\d_architecture\registers\architectural_clarity.md"
 
-## Part IV — Architectural Clarity Register & Working Principles
+<summary><h1>Part IV — Architectural Clarity Register & Working Principles</h1></summary>
 
-### 12. Architectural Clarity Register
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="20%">Version</th>
+      <th align="left" width="20%">Author</th>
+      <th align="left" width="50%">Project & File Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>d\foundation\d_architecture\registers\architectural_clarity.md</td>
+    </tr>
+  </tbody>
+</table>
+
+# 12. Architectural Clarity Register
 
 | Area | Question Requiring Clarity |
 |---|---|
@@ -22,3 +43,4 @@
 | `Transition` vs `Transaction` | Is a transaction strictly a bounded set of transitions, and how does ownership transfer decompose? |
 | `AREA` & `Grid` | Are they shared spatial-domain strategies rather than foundational primitives? |
 | Repository | Which boundaries are conceptual and which are only organizational? |
+

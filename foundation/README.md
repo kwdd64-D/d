@@ -1,13 +1,45 @@
-# "D:\d\foundation\README.md"
-
-- This is where D begins, the fundamental truth of the machine, with as few human assumptions as possible
-
-- These folders and files are intended to outline the intent, that lead to the architecture, that lead to the bedrock
 
 <details open>
-<summary>Web Repository Navigation</summary>
+<!-- Foundation Details -->
+<summary><h1>Foundation</h1></summary>
 
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="20%">Version</th>
+      <th align="left" width="20%">Author</th>
+      <th align="left" width="50%">Project & File Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>d\foundation\README.md</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details open>
+<!-- Purpose and Goals -->
+<summary><h1>Purpose and Goals</h1></summary>
+
+<ul> This is where D begins, the fundamental truth of the machine, with as few human assumptions as possible. </ul>
+<ul> These folders and files are intended to outline the intent, that lead to the architecture, that lead to the bedrock </ul>
+
+</details>
+
+<details open>
 <!-- Web Links -->
+<summary><h1>Web Repository Navigation</h1></summary>
+
 <table width="100%">
   <thead>
     <tr>
@@ -52,9 +84,9 @@
 </details>
 
 <details>
-<summary>Local Repository Navigation</summary>
-
 <!-- Local Links -->
+<summary><h1>Local Repository Navigation</h1></summary>
+
 <table width="100%">
   <thead>
     <tr>
@@ -97,6 +129,4 @@
 </table>
 
 </details>
-
-
 

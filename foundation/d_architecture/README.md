@@ -1,19 +1,36 @@
-# "D:\d\foundation\d_architecture\README.md"
-
-This should become a brief readme for
-
-conceptual_model
-governance
-implementation_standards
-principles
-registers
-
-brief explanation of each in the table with a link to them
 
 <details open>
-<summary>Web Repository Navigation</summary>
+<!-- Architecture Details -->
+<summary><h1>Part I - Foundational Architecture</h1></summary>
 
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" colspan="4"><i>Details</i></th>
+    </tr>
+    <tr>
+      <th align="left" width="10%">Date</th>
+      <th align="left" width="20%">Version</th>
+      <th align="left" width="20%">Author</th>
+      <th align="left" width="50%">Project & File Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12/14/26</td>
+      <td>0.1.0</td>
+      <td>( )</td>
+      <td>d\foundation\d_architecture\README.md</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+<details open>
 <!-- Web Links -->
+<summary><h1>Web Repository Navigation</h1></summary>
+
 <table width="100%">
   <thead>
     <tr>
@@ -70,9 +87,9 @@ brief explanation of each in the table with a link to them
 </details>
 
 <details>
-<summary>Local Repository Navigation</summary>
-
 <!-- Local Links -->
+<summary><h1>Local Repository Navigation</h1></summary>
+
 <table width="100%">
   <thead>
     <tr>
@@ -118,7 +135,7 @@ brief explanation of each in the table with a link to them
     </tr>		
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
-      <td><a class="internal-link" data-href="/README.md">Home</a></td> <!-- This is not taking me back correctly -->
+      <td><a class="internal-link" data-href="/README.md">Home</a></td> <!-- This works correctly -->
       <td>Return to main Readme</td>
       <td></td>
       <td></td>
