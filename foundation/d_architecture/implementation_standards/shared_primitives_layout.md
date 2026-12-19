@@ -36,9 +36,9 @@ D:\D\
 │   ├── host_abi.inc            # Host procedure contract (external shim)
 │   └── uefi.inc                # EFI constants (deferred)
 ├── core\                       # Shared substrate-agnostic logic (code only)
-│   ├── bounded_discovery.inc   # FindCapability (DCT1/DCP2)
-│   ├── capability_owner.inc    # MaterializeOwnedCapsule & SealOwnedDescriptor
-│   └── raw_input.inc           # AppendRawEvent / ConsumeNextRawEvent (DRP1/DRE)
+│   ├── bounded_discovery.inc   # FindCapability (DCT1/DCP2) — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
+│   ├── capability_owner.inc    # MaterializeOwnedCapsule & SealOwnedDescriptor — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
+│   └── raw_input.inc           # AppendRawEvent / ConsumeNextRawEvent (DRP1/DRE) — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
 │   # framebuffer.inc and draw2d.inc ejected — observation only
 ├── drivers\                    # Hardware and OS adapters (code only, external to Machine)
 │   ├── ps2_keyboard.inc        # 8042 polling (deferred)
