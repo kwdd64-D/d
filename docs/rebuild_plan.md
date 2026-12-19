@@ -1,14 +1,15 @@
-# "D:\d\rebuild_plan.md"
+# "D:\d\docs\rebuild_plan.md"
 
 - This is a rebuild plan for the existing work that needs to be aligned with the d architecture
 
 ----
 
-1	Publish current D:\D\ architecture and project structure - Shared baseline
-2	Add d_uefi_snap and organize its captured data	         - Evidence repository
-3	Establish the initial machine-negotiation plan	         - Testable milestones
-4	Investigate PS/2 and base video	                         - First working machine interface
-5	Refine architecture from actual findings	             - Architecture grounded in reality
+1. Publish and stabilize current D architecture and project structure — Shared baseline (authoritative)
+2. Implement minimal Windows host shim + one small observation or consumer path — First exposable for user feedback
+3. Collect feedback and correct contracts/ownership only where real use forces a change — Architecture remains authoritative
+4. Mark UEFI / bare-metal paths as deferred stubs — Do not implement until Windows feedback justifies opening them
+5. Mark FPGA paths as deferred stubs — Lowest priority
+6. Refine architecture from actual findings — Architecture grounded in reality
 
 ----
 
@@ -21,26 +22,21 @@ where its evidence lives, and what its current state is
 
 unified structure:
 
-- Architecture establishes what D is intended to be
+- Architecture establishes what D is intended to be (Machine domain is invariant)
 - Governance establishes how decisions, ownership and changes are handled
 - Bedrock investigates what the physical machine actually provides
-- UEFI reconnaissance records what the existing machine exposes
-- Implementation becomes the process of negotiating those capabilities into something useful
+- Windows host shim provides the first exposable test environment
+- UEFI reconnaissance and bare-metal paths are deferred evidence and future work
+- Implementation becomes the process of negotiating capabilities under the architecture rules
 
 ----
 
 next phase deliberately evidence-led:
 
 1. Get the architecture and repository into a stable, accessible state
-2. Organize the UEFI reconnaissance evidence
-3. Identify the machine's actual capabilities and limitations
+2. Expose a minimal Windows host shim for feedback
+3. Identify actual capability gaps from that feedback
 4. Choose one small, verifiable point of interaction
-5. Use AI to challenge the proposed approach before you spend time implementing it
+5. Use AI to challenge the proposed approach before implementing it
 6. Only then write and test the assembly needed to cross that boundary
-
-----
-
-
-
-
-
+7. Keep all non-Windows paths as deferred stubs until the architecture and feedback loop require them
