@@ -28,7 +28,8 @@
 ```text
 D:\D\
 ├── contracts\                  # Pure constants & record offsets (zero bytes emitted)
-│   ├── spatial.inc             # AREA: 32-byte spatial record (observation only)
+│   ├── spatial.inc             # Observation-only AREA record (AREA_X, AREA_Y, AREA_W, AREA_H) — must not be included by core-facing modules.
+│   ├── fabric_coords.inc       # Compile-time coordinate translation macros (1a01–8P16 -> decimal 0–4095 per spatial_addressing.md, zero runtime bytes).
 │   ├── capability.inc          # DCT1, DCP2, DPU1, DOC1, DRP1, DRE
 │   ├── facts.inc               # DMF1, DBE1
 │   ├── xhci.inc                # DXH1 and xHCI constants (deferred bare-metal)
