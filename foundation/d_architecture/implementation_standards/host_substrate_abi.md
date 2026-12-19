@@ -39,4 +39,4 @@
 
   - Host action codes: `HOST_KEY_IGNORED = 0`, `HOST_KEY_REDRAW = 1`, `HOST_KEY_DONE = 2`.
 
-The Machine core is strictly headless and does not depend on the Optional Observation Host Contract to execute. Framebuffer binding and blitting are optional observation-host services used only when an observation cartridge is active. The Machine core must operate cleanly with zero human observation cartridges loaded and must produce identical results under identical inputs regardless of which host shim is present and whether any observation cartridge is loaded.
+The Machine core is strictly headless and does not depend on the Optional Observation Host Contract to execute. Framebuffer binding and blitting are optional observation-host services used only when an observation cartridge is active. The Machine core must operate cleanly with zero human observation cartridges loaded and must produce identical results under identical inputs regardless of which conforming host shim is present under identical Machine input conditions and whether any observation cartridge is loaded.
