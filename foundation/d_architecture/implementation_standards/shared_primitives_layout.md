@@ -35,7 +35,7 @@ D:\D\
 │   ├── keys.inc                # Canonical KEY_* and HOST_KEY_* identities (decimal)
 │   ├── host_abi.inc            # Host procedure contract (external shim)
 │   └── uefi.inc                # EFI constants (deferred)
-├── core\                       # Shared substrate-agnostic logic (code only)
+├── core\                       # Candidate core logic; each responsibility pending Ejection Rule evaluation.
 │   ├── bounded_discovery.inc   # FindCapability (DCT1/DCP2) — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
 │   ├── capability_owner.inc    # MaterializeOwnedCapsule & SealOwnedDescriptor — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
 │   └── raw_input.inc           # AppendRawEvent / ConsumeNextRawEvent (DRP1/DRE) — candidate under Ejection Rule evaluation; retain only if proven a fundamental Machine requirement
