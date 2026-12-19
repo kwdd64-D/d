@@ -27,7 +27,7 @@
 - Only the top-level entry file for a host shim (`.asm` / `.fasm`) declares PE/COFF sections (`.text`, `.data`, `.bss`, and `.idata` for Windows or `.reloc` for UEFI) and controls include order.
 - Machine core logic and cartridges assemble as position-independent flat 64-bit binaries (`.bin`) with zero section directives and zero external libraries.
 - Every included `.inc` file contains **zero section directives** and follows a strict role split:
-  - `*_const.inc` — constants and record offsets only (zero bytes emitted)
+  - `*_const.inc` or files under `contracts/` — constants and record offsets only (zero bytes emitted)
   - `*_data.inc` — initialized data only
   - `*_bss.inc` — uninitialized or zero-filled reservations only (`rb` / `dq ?`)
   - `*.inc` — executable code only
@@ -54,13 +54,13 @@ section '.bss' data readable writeable
 
 ; 4. Executable code (single '.text' section) — host shim only
 section '.text' code readable executable
-    ; Host adapter + observation cartridge includes
+    ; Host adapter includes only
+    ; Observation cartridges are loaded at runtime into a cartridge slot; they are not statically compiled into the host shim
     ; Entry point
 
 ; 5. Target-specific sections — host shim only
 ; Windows: section '.idata' import data readable
 ; UEFI:    section '.reloc' fixups data discardable
+```
+Note: For minimal host shims, collapsing .data, .text, .idata, and trailing .bss into a single flat PE section can eliminate 512-byte section alignment padding. This requires FASM output verification and remains optional.
 
-Note: 
-
-Minimal host shims may collapse .data, .text, .idata, and trailing .bss into a single flat section to avoid 512-byte section padding bloat ensures byte-budget rule doesn't contradict standard host template.
