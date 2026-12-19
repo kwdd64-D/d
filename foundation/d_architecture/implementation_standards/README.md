@@ -43,3 +43,7 @@
 
 <a class="internal-link" data-href="../implementation_standards/tables_assets_facts.md">Tables Assets Facts</a>
 
+# 9. Spatial Addressing & Coordinate Mapping
+
+<a class="internal-link" data-href="../implementation_standards/spatial_addressing.mdd">Spatial Addressing & Coordinate Mapping</a>
+
