@@ -5,7 +5,8 @@
 ----
 
 1. Publish and stabilize current D architecture and project structure — Shared baseline (authoritative)
-2. Implement minimal Windows host shim + one small observation or consumer path — First exposable for user feedback
+2. Implement minimal Windows host shim + one small observation or consumer path — First exposable for user feedback  
+   Acceptance gate: demonstrate headless Machine operation with zero observation cartridges loaded before treating any Windows visual presentation as proof of Machine operation.
 3. Collect feedback and correct contracts/ownership only where real use forces a change — Architecture remains authoritative
 4. Mark UEFI / bare-metal paths as deferred stubs — Do not implement until Windows feedback justifies opening them
 5. Mark FPGA paths as deferred stubs — Lowest priority
