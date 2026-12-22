@@ -49,13 +49,13 @@ A shim to allow consumption of the current internet might be possbile
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_fwb/fpga/README.md">FPGA</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_fwb/fpga/README.md">FPGA</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_fwb/x86_64/README.md">x86_64</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_fwb/x86_64/README.md">x86_64</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
