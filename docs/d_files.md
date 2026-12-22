@@ -1,11 +1,12 @@
 # d - File List 
  
-Generated: Thu 12/17/2026  7:31:04.84 
+Generated: Sun 12/20/2026 10:46:03.68 
  
 ``` 
 Folder PATH listing for volume D - Disposable
-Volume serial number is 000001A7 2E70:9957
+Volume serial number is 0000016C 2E70:9957
 D:\D
+|   New.md
 |   README.md
 |   
 +---.obsidian
@@ -102,6 +103,7 @@ D:\D
 |   |   |       memory_layout.md
 |   |   |       README.md
 |   |   |       shared_primitives_layout.md
+|   |   |       spatial_addressing.md
 |   |   |       tables_assets_facts.md
 |   |   |       
 |   |   +---principles
@@ -131,10 +133,6 @@ D:\D
 |   \---d_intent
 |           README.md
 |           
-+---governance
-|       hardware_capability.md
-|       
-+---implementations
 +---iterations
 |   |   README.md
 |   |   
@@ -225,7 +223,6 @@ D:\D
 |                   README.md
 |                   validate-bundle.sh
 |                   
-+---lab
 +---observable
 |       README.md
 |       
@@ -236,16 +233,29 @@ D:\D
 |   |       collaborative_Investigation.md
 |   |       README.md
 |   |       
+|   +---data
+|   |       README.md
+|   |       
 |   +---fpga
 |   |   |   README.md
 |   |   |   
-|   |   \---ULX3S
+|   |   \---ulx3s
 |   |           README.md
 |   |           
+|   +---resources
+|   |       D_1280x384.png
+|   |       README.md
+|   |       
+|   +---status
+|   |       status.md
+|   |       
 |   \---x86_64
 |       |   README.md
 |       |   
-|       \---data
+|       +---bare_metal
+|       |       README.md
+|       |       
+|       \---windows
 |               README.md
 |               
 \---utilities
