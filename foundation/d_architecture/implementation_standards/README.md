@@ -44,43 +44,37 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/carts/README.md">Carts</a></td>
-      <td>..</td>
-      <td>..</td>
-      <td>..</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/boot_negotiation.md">Boot negotiation</a></td>
+	  <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/boot_negotiation.md">Boot negotiation</a></td>
       <td>..</td>
       <td>..</td>
       <td>..</td>
     </tr>  
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/host_substrate_abi.md">Host Substrate ABIt</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/host_substrate_abi.md">Host Substrate ABIt</a></td>
       <td>...</td>
       <td>..</td>
       <td>..</td>
     </tr>	
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/memory_layout.md">Memory Layouts</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards//memory_layout.md">Memory Layouts</a></td>
       <td>...</td>
       <td></td>
       <td></td>
     </tr>		
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/shared_primitives_layout.md">Shared Primitives Layout</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards//shared_primitives_layout.md">Shared Primitives Layout</a></td>
       <td>...</td>
       <td>..</td>
       <td>..</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/tables_assets_facts.md">Tables Assets Facts</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards//tables_assets_facts.md">Tables Assets Facts</a></td>
       <td>...</td>
       <td>..</td>
       <td>..</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/spatial_addressing.md">Spatial Addressing & Coordinate Mapping</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/spatial_addressing.md">Spatial Addressing & Coordinate Mapping</a></td>
       <td>...</td>
       <td>..</td>
       <td>..</td>
