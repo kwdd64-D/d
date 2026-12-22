@@ -51,7 +51,7 @@
       <td>...</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/x86_64/README.md">x86_64</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_fce/x86_64/README.md">x86_64</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
