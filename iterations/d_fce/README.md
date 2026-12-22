@@ -45,13 +45,13 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_fce/fpga/README.md">FPGA</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_fce/fpga/README.md">FPGA</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/x86_64/fpga/README.md">x86_64</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/x86_64/fpga/README.md">x86_64</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
