@@ -62,7 +62,7 @@ In most cases an html experiment that became an iteration and tested on availabl
       <td>..</td>
     </tr>	
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_frag/README.md">Flat Rune Assembler Generator</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_frag/README.md">Flat Rune Assembler Generator</a></td>
       <td>flat rune assembler generic - a replacement for fasm and fasmg in time</td>
       <td></td>
       <td></td>
