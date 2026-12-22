@@ -239,17 +239,11 @@ beta rather than a claim of universal firmware compatibility.
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/d_uefi_snap/examples/README.md">Examples</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/tree/main/iterations/tools/d_uefi_snap/examples">Examples</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_tlm/x86_64/README.md">other</a></td>
-      <td>...</td>
-      <td>...</td>
-      <td>...</td>
-    </tr>	
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
       <td><a href="https://github.com/kwdd64-D/d/blob/main/README.md">Home</a></td> <!-- This works correctly -->
@@ -284,12 +278,6 @@ beta rather than a claim of universal firmware compatibility.
       <td>...</td>
       <td>...</td>
     </tr>	
-    <tr>
-      <td><a class="internal-link" data-href="../tools/x86_64/README.md">x86_64</a></td>
-      <td>...</td>
-      <td>...</td>
-      <td>...</td>
-    </tr>		
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
       <td><a class="internal-link" data-href="/README.md">Home</a></td> <!-- This works correctly -->
