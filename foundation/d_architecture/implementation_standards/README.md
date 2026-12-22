@@ -51,7 +51,6 @@
     </tr>
     <tr>
       <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/boot_negotiation.md">Boot negotiation</a></td>
-		<td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/boot_negotiation.md">Test</a></td>
       <td>..</td>
       <td>..</td>
       <td>..</td>
