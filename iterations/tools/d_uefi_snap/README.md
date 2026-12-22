@@ -221,10 +221,7 @@ The current release has been exercised on two x86-64 UEFI machines from
 different platform and firmware generations. It should be treated as a public
 beta rather than a claim of universal firmware compatibility.
 
-
-
-
-<details open>
+<details name="nav" open>
 <!-- Web Links -->
 <summary><h1>Web Repository Navigation</h1></summary>
 
@@ -264,8 +261,7 @@ beta rather than a claim of universal firmware compatibility.
 </table>
 
 </details>
-
-<details>
+<details name="nav">
 <!-- Local Links -->
 <summary><h1>Local Repository Navigation</h1></summary>
 
