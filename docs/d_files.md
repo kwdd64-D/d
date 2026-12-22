@@ -1,12 +1,12 @@
 # d - File List 
  
-Generated: Sun 12/20/2026 10:46:03.68 
+Generated: Tue 12/22/2026 12:14:40.76 
  
 ``` 
 Folder PATH listing for volume D - Disposable
-Volume serial number is 0000016C 2E70:9957
+Volume serial number is 000001FC 2E70:9957
 D:\D
-|   New.md
+|   AGENTS.md
 |   README.md
 |   
 +---.obsidian
@@ -22,6 +22,13 @@ D:\D
 |   |   README.md
 |   |   rebuild_plan.md
 |   |   
+|   +---ai_navigation
+|   |       AI_AUTHORITY_MAP.md
+|   |       AI_NAVIGATION.md
+|   |       AI_START_HERE.md
+|   |       AI_VALIDATION.md
+|   |       AI_WORKING_RULES.md
+|   |       
 |   \---apps
 |       |   README.md
 |       |   
@@ -239,7 +246,7 @@ D:\D
 |   +---fpga
 |   |   |   README.md
 |   |   |   
-|   |   \---ulx3s
+|   |   \---ULX3S
 |   |           README.md
 |   |           
 |   +---resources
@@ -253,6 +260,9 @@ D:\D
 |       |   README.md
 |       |   
 |       +---bare_metal
+|       |       README.md
+|       |       
+|       +---data
 |       |       README.md
 |       |       
 |       \---windows
