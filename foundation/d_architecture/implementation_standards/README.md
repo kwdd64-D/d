@@ -50,7 +50,7 @@
       <td>..</td>
     </tr>
     <tr>
-      <td><a class="internal-link" data-href="../implementation_standards/boot_negotiation.md">Boot negotiation</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/foundation/d_architecture/implementation_standards/boot_negotiation.md">Boot negotiation</a></td>
       <td>..</td>
       <td>..</td>
       <td>..</td>
