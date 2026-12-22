@@ -302,9 +302,6 @@ beta rather than a claim of universal firmware compatibility.
 
 </details>
 
-
-
-
 ## License
 
 The snapshot script, documentation, examples, and validation helper are released
