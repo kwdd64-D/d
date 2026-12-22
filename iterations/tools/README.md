@@ -45,17 +45,11 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/tools/fpga/README.md">FPGA</a></td>
+      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/tools/d_uefi_snap/README.md">D UEFI SNAP</a></td>
       <td>...</td>
       <td>...</td>
       <td>...</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/kwdd64-D/d/blob/main/iterations/d_tlm/x86_64/README.md">x86_64</a></td>
-      <td>...</td>
-      <td>...</td>
-      <td>...</td>
-    </tr>	
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
       <td><a href="https://github.com/kwdd64-D/d/blob/main/README.md">Home</a></td> <!-- This works correctly -->
@@ -91,12 +85,6 @@
       <td>...</td>
       <td>...</td>
     </tr>	
-    <tr>
-      <td><a class="internal-link" data-href="../tools/x86_64/README.md">x86_64</a></td>
-      <td>...</td>
-      <td>...</td>
-      <td>...</td>
-    </tr>		
 <!-- Keep this and other shortcuts at the bottom -->	
 	<tr>
       <td><a class="internal-link" data-href="/README.md">Home</a></td> <!-- This works correctly -->
