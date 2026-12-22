@@ -27,7 +27,7 @@
 
 - These tools are not a part of the D tool-chain itself they are tools utilized to help build D
 
-<details open>
+<details name="nav" open>
 <!-- Web Links -->
 <summary><h1>Web Repository Navigation</h1></summary>
 
@@ -62,7 +62,7 @@
 
 </details>
 
-<details>
+<details name="nav">
 <!-- Local Links -->
 <summary><h1>Local Repository Navigation</h1></summary>
 
